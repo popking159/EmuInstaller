@@ -1,5 +1,5 @@
 {
-    "version": "1.5",
-    "changelog": "- دعم free servers\n- الاصدار الثانى",
+    "version": "1.6",
+    "changelog": "- دعم free servers\n- add emu manager",
     "script_url": "https://raw.githubusercontent.com/popking159/EmuInstaller/main/myinstaller.sh"
 }

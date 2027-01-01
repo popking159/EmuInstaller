@@ -1,0 +1,1337 @@
+# Dutch translation for EmuInstaller
+msgid ""
+msgstr ""
+"Project-Id-Version: EmuInstaller 1.6\n"
+"POT-Creation-Date: 2026-12-14 18:35+0200\n"
+"PO-Revision-Date: 2026-12-14 18:35+0200\n"
+"Last-Translator: EmuInstaller Team\n"
+"Language-Team: Dutch\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: theme.py:24
+msgid "Cyber Cyan"
+msgstr "Cyber Cyaan"
+
+#: theme.py:25
+msgid "Royal Gold"
+msgstr "Koninklijk Goud"
+
+#: theme.py:26
+msgid "Emerald Green"
+msgstr "Smaragdgroen"
+
+#: theme.py:27
+msgid "Neon Purple"
+msgstr "Neon Paars"
+
+#: theme.py:28
+msgid "Crimson Red"
+msgstr "Karmozijnrood"
+
+#: updater.py:149
+msgid "Invalid update response from server."
+msgstr "Ongeldige updatereactie van server."
+
+#: updater.py:171
+msgid "%s is up to date."
+msgstr "%s is up-to-date."
+
+#: updater.py:181
+msgid ""
+"New update available for %s!\n"
+"\n"
+"• Current Version: %s\n"
+"• Latest Version:  v%s\n"
+"\n"
+msgstr ""
+"Nieuwe update beschikbaar voor %s!\n"
+"\n"
+"• Huidige versie: %s\n"
+"• Nieuwste versie: v%s\n"
+"\n"
+
+#: updater.py:187 updater.py:284
+msgid ""
+"What's New:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Wat is er nieuw:\n"
+"%s\n"
+"\n"
+
+#: updater.py:188 updater.py:285
+msgid "Do you want to install this update now?"
+msgstr "Wilt u deze update nu installeren?"
+
+#: updater.py:200
+msgid ""
+"%s is up to date.\n"
+"\n"
+"Current Version: %s\n"
+"Latest Version:  %s"
+msgstr ""
+"%s is up-to-date.\n"
+"\n"
+"Huidige versie:  %s\n"
+"Nieuwste versie: %s"
+
+#: updater.py:215
+msgid ""
+"Update check failed:\n"
+"%s"
+msgstr ""
+"Updatecontrole mislukt:\n"
+"%s"
+
+#: updater.py:236
+msgid "Updating %s"
+msgstr "%s bijwerken"
+
+#: updater.py:251
+msgid ""
+"%s updated successfully!\n"
+"Please restart Enigma2 (GUI)."
+msgstr ""
+"%s succesvol bijgewerkt!\n"
+"Herstart Enigma2 (GUI)."
+
+#: updater.py:257
+msgid "Update installation failed. Please check your internet connection."
+msgstr "Update-installatie mislukt. Controleer uw internetverbinding."
+
+#: updater.py:269
+msgid ""
+"%s update finished!\n"
+"Please restart Enigma2 (GUI) to apply changes."
+msgstr ""
+"Update van %s voltooid!\n"
+"Herstart Enigma2 (GUI) om wijzigingen toe te passen."
+
+#: updater.py:280
+msgid ""
+"Update Available: v%s (Current: %s)\n"
+"\n"
+msgstr ""
+"Update beschikbaar: v%s (Huidig: %s)\n"
+"\n"
+
+#: updater.py:294
+msgid ""
+"%s (v%s)\n"
+"\n"
+"Status: Up to date\n"
+"GitHub: %s"
+msgstr ""
+"%s (v%s)\n"
+"\n"
+"Status: Up-to-date\n"
+"GitHub: %s"
+
+#: emu_manager.py:399
+msgid "No SoftCam selected."
+msgstr "Geen SoftCam geselecteerd."
+
+#: emu_manager.py:403
+msgid ""
+"SoftCam binary not found:\n"
+"%s"
+msgstr ""
+"SoftCam-binair bestand niet gevonden:\n"
+"%s"
+
+#: emu_manager.py:848
+msgid ""
+"Emu Manager is currently disabled.\n"
+"Enable it in EmuInstaller -> OK -> Setup."
+msgstr ""
+"Emu Manager is momenteel uitgeschakeld.\n"
+"Schakel in via EmuInstaller -> OK -> Setup."
+
+#: emu_manager.py:857
+msgid "No active SoftCam selected in Emu Manager."
+msgstr "Geen actieve SoftCam geselecteerd in Emu Manager."
+
+#: emu_manager.py:867
+msgid "Restarted %s"
+msgstr "%s herstart"
+
+#: emu_manager.py:874
+msgid ""
+"Failed to restart %s:\n"
+"%s"
+msgstr ""
+"Herstarten van %s mislukt:\n"
+"%s"
+
+#: emu_manager.py:1011 plugin.py:2810
+msgid "Emu Manager"
+msgstr "Emu Manager"
+
+#: emu_manager.py:1019
+msgid "Stop"
+msgstr "Stop"
+
+#: emu_manager.py:1020
+msgid "Start"
+msgstr "Start"
+
+#: emu_manager.py:1021
+msgid "Restart"
+msgstr "Herstart"
+
+#: emu_manager.py:1022
+msgid "Setup"
+msgstr "Instell."
+
+#: emu_manager.py:1099
+msgid "Active (Running)"
+msgstr "Actief (Actief)"
+
+#: emu_manager.py:1101
+msgid "Selected (Stopped)"
+msgstr "Gekozen (Gestopt)"
+
+#: emu_manager.py:1103
+msgid "Inactive"
+msgstr "Inactief"
+
+#: emu_manager.py:1106
+msgid "(No binaries in %s)"
+msgstr "(Geen binaire bestanden in %s)"
+
+#: emu_manager.py:1108
+msgid "Press GREEN in main menu to install"
+msgstr "Druk op GROEN in hoofdmenu om te installeren"
+
+#: emu_manager.py:1116
+msgid "Manager: ENABLED"
+msgstr "Manager: AAN"
+
+#: emu_manager.py:1120
+msgid "Manager: DISABLED"
+msgstr "Manager: UIT"
+
+#: emu_manager.py:1130
+msgid "Self-managed (All images)"
+msgstr "Zelfbeheerd (Alle images)"
+
+#: emu_manager.py:1130
+msgid "Disabled (Image mode)"
+msgstr "Uitgeschakeld (Image-modus)"
+
+#: emu_manager.py:1131 plugin.py:2667
+msgid "None"
+msgstr "Geen"
+
+#: emu_manager.py:1133
+msgid "Mode:     %s"
+msgstr "Modus:    %s"
+
+#: emu_manager.py:1134
+msgid "Bin Dir:  %s"
+msgstr "Bin Map:  %s"
+
+#: emu_manager.py:1135
+msgid "Cfg Dir:  %s"
+msgstr "Cfg Map:  %s"
+
+#: emu_manager.py:1136
+msgid "Selected: %s"
+msgstr "Gekozen:  %s"
+
+#: emu_manager.py:1137
+msgid "Running:  %s"
+msgstr "Actief:   %s"
+
+#: emu_manager.py:1139
+msgid "ECM Info:"
+msgstr "ECM Info:"
+
+#: emu_manager.py:1140
+msgid "(No active ECM info)"
+msgstr "(Geen actieve ECM-info)"
+
+#: emu_manager.py:1196
+msgid ""
+"Emu Manager error:\n"
+"%s"
+msgstr ""
+"Emu Manager fout:\n"
+"%s"
+
+#: emu_manager.py:1215
+msgid ""
+"Emu Manager is disabled.\n"
+"\n"
+"Enable self-managed Emu Manager and start %s?"
+msgstr ""
+"Emu Manager is uitgeschakeld.\n"
+"\n"
+"Zelfbeheerde Emu Manager inschakelen en %s starten?"
+
+#: emu_manager.py:1232
+msgid "Restarting %s..."
+msgstr "%s herstarten..."
+
+#: emu_manager.py:1232
+msgid "Starting %s..."
+msgstr "%s starten..."
+
+#: emu_manager.py:1233
+msgid "Restarted %s successfully."
+msgstr "%s succesvol herstart."
+
+#: emu_manager.py:1233
+msgid "Started %s successfully."
+msgstr "%s succesvol gestart."
+
+#: emu_manager.py:1245
+msgid ""
+"No SoftCam binary available in %s.\n"
+"Install binaries first (GREEN in main menu)."
+msgstr ""
+"Geen SoftCam-binair bestand beschikbaar in %s.\n"
+"Installeer eerst binaire bestanden (GROEN in hoofdmenu)."
+
+#: emu_manager.py:1263
+msgid "No SoftCam selected or running."
+msgstr "Geen SoftCam geselecteerd of actief."
+
+#: emu_manager.py:1286
+msgid "No running SoftCam to stop."
+msgstr "Geen actieve SoftCam om te stoppen."
+
+#: emu_manager.py:1299
+msgid "Stopped %s."
+msgstr "%s gestopt."
+
+#: emu_manager.py:1301
+msgid "Stopping %s..."
+msgstr "%s stoppen..."
+
+#: emu_manager.py:1394
+msgid "Plugin Settings"
+msgstr "Plugin-instellingen"
+
+#: emu_manager.py:1399 biss_manager.py:1063 biss_manager.py:1071 plugin.py:1184 plugin.py:1480 plugin.py:1786
+msgid "Cancel"
+msgstr "Annuleer"
+
+#: emu_manager.py:1400 plugin.py:1787
+msgid "Save"
+msgstr "Opslaan"
+
+#: emu_manager.py:1415
+msgid "Skin color style"
+msgstr "Skin-kleurstijl"
+
+#: emu_manager.py:1416
+msgid "Auto restart Emu after update"
+msgstr "Emu automatisch herstarten na update"
+
+#: emu_manager.py:1417
+msgid "Enable Emu Manager (self-managed)"
+msgstr "Emu Manager inschakelen (zelfbeheerd)"
+
+#: emu_manager.py:1418
+msgid "SoftCam binaries directory"
+msgstr "Map voor SoftCam-binaire bestanden"
+
+#: emu_manager.py:1419
+msgid "SoftCam config directory"
+msgstr "Map voor SoftCam-configuratie"
+
+#: emu_manager.py:1420
+msgid "Show 'Restart softcam' in extensions"
+msgstr "Toon 'Softcam herstarten' in extensies"
+
+#: emu_manager.py:1462
+msgid ""
+"Failed to create directory:\n"
+"%s"
+msgstr ""
+"Kan map niet aanmaken:\n"
+"%s"
+
+#: biss_manager.py:148
+msgid "Invalid BISS key length (%d). Enter 16 hex digits (or 12 without checksums)."
+msgstr "Ongeldige BISS-sleutellengte (%d). Voer 16 hex-tekens (of 12 zonder checksum) in."
+
+#: biss_manager.py:216 biss_manager.py:1011
+msgid "Unknown Channel"
+msgstr "Onbekend kanaal"
+
+#: biss_manager.py:504
+msgid "< Back"
+msgstr "< Terug"
+
+#: biss_manager.py:505
+msgid "CLR"
+msgstr "WIS"
+
+#: biss_manager.py:506
+msgid "HIST"
+msgstr "GESCH"
+
+#: biss_manager.py:507
+msgid "OK"
+msgstr "OK"
+
+#: biss_manager.py:918
+msgid "Add BISS Key"
+msgstr "BISS-sleutel toevoegen"
+
+#: biss_manager.py:1016
+msgid "Channel: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+msgstr "Zender: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+
+#: biss_manager.py:1064
+msgid "Restore"
+msgstr "Herstel"
+
+#: biss_manager.py:1065
+msgid "Delete"
+msgstr "Wissen"
+
+#: biss_manager.py:1066
+msgid "Keys"
+msgstr "Toetsen"
+
+#: biss_manager.py:1067
+msgid "UP/DOWN: Select Key  |  OK/GREEN: Restore  |  YELLOW: Delete  |  LEFT: Keys"
+msgstr "OMHOOG/OMLAAG: Kies | OK/GROEN: Herstel | GEEL: Wis | LINKS: Toetsen"
+
+#: biss_manager.py:1072
+msgid "OK / Save"
+msgstr "OK / Opslaan"
+
+#: biss_manager.py:1073
+msgid "Clear"
+msgstr "Wissen"
+
+#: biss_manager.py:1074
+msgid "Saved Keys"
+msgstr "Opgeslagen"
+
+#: biss_manager.py:1076
+msgid "Arrows: Navigate  |  RIGHT: Saved Keys  |  0-9: Digit  |  OK: Press Key"
+msgstr "Pijlen: Navigeer | RECHTS: Opgeslagen | 0-9: Cijfer | OK: Toets"
+
+#: biss_manager.py:1080
+msgid "Arrows: Navigate  |  0-9: Quick Digit  |  OK: Press Key  |  GREEN: Save"
+msgstr "Pijlen: Navigeer | 0-9: Cijfer | OK: Toets | GROEN: Opslaan"
+
+#: biss_manager.py:1085
+msgid "%d / 16 hex"
+msgstr "%d / 16 hex"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (0/10)"
+msgstr "Opgeslagen (0/10)"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (%d/10)"
+msgstr "Opgeslagen (%d/10)"
+
+#: biss_manager.py:1149
+msgid ""
+"No saved BISS keys yet.\n"
+"Save a key to store it here."
+msgstr ""
+"Nog geen BISS-sleutels.\n"
+"Sla een sleutel op voor hier."
+
+#: biss_manager.py:1164
+msgid "OK: Restore  |  YELLOW: Delete"
+msgstr "OK: Herstel  |  GEEL: Wis"
+
+#: biss_manager.py:1326
+msgid "No saved BISS keys yet."
+msgstr "Nog geen BISS-sleutels opgeslagen."
+
+#: plugin.py:138
+msgid ""
+"%s v%s\n"
+"Created by MNASR\n"
+"Supported images: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK button: Emu Manager (Start/Stop/Restart/Setup)\n"
+"Yellow button: Update binary / config / SoftCam.Key / CSS / plugin\n"
+"Blue button: Plugin Settings (Skin, Auto-restart, Emu Mgr)\n"
+"Menu button: Add reader (manual) or fetch free CCcam:\n"
+"  - CCCamIPTV.tv       (returns OSCam reader)\n"
+"  - cccam.net          (returns C-line, converted)\n"
+"  - cccampri.me        (returns C-line, converted)\n"
+"  - cccamsate.com      (returns C-line, converted)\n"
+"  - cccam-premium.pro  (returns C-line, converted)\n"
+"  - testcline.com      (captcha – manual entry)"
+msgstr ""
+"%s v%s\n"
+"Gemaakt door MNASR\n"
+"Ondersteunde images: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK-knop: Emu Manager (Start/Stop/Herstart/Instell.)\n"
+"Gele knop: Update binair / config / SoftCam.Key / CSS / plugin\n"
+"Blauwe knop: Instellingen (Thema, Auto-herstart, Emu Mgr)\n"
+"Menu-knop: Reader toevoegen (handmatig) of gratis CCcam:\n"
+"  - CCCamIPTV.tv       (geeft OSCam reader)\n"
+"  - cccam.net          (geeft C-lijn, geconverteerd)\n"
+"  - cccampri.me        (geeft C-lijn, geconverteerd)\n"
+"  - cccamsate.com      (geeft C-lijn, geconverteerd)\n"
+"  - cccam-premium.pro  (geeft C-lijn, geconverteerd)\n"
+"  - testcline.com      (captcha – handmatige invoer)"
+
+#: plugin.py:381
+msgid "opkg not found. Cannot install from feed."
+msgstr "opkg niet gevonden. Kan niet vanaf feed installeren."
+
+#: plugin.py:385
+msgid "Updating package list..."
+msgstr "Pakketlijst bijwerken..."
+
+#: plugin.py:389
+msgid "opkg update failed. Continuing anyway..."
+msgstr "opkg update mislukt. Toch doorgaan..."
+
+#: plugin.py:391
+msgid "Installing softcam-support and libdvbcsa..."
+msgstr "softcam-support en libdvbcsa installeren..."
+
+#: plugin.py:396
+msgid "softcam-support and libdvbcsa installed successfully."
+msgstr "softcam-support en libdvbcsa succesvol geïnstalleerd."
+
+#: plugin.py:399
+msgid ""
+"softcam-support or libdvbcsa not found in feed.\n"
+"Continuing..."
+msgstr ""
+"softcam-support of libdvbcsa niet in feed gevonden.\n"
+"Doorgaan..."
+
+#: plugin.py:402
+msgid "Error installing from feed: %s"
+msgstr "Fout bij installeren vanaf feed: %s"
+
+#: plugin.py:541
+msgid "No binary selected."
+msgstr "Geen binair bestand geselecteerd."
+
+#: plugin.py:554
+msgid "Downloaded %s is empty."
+msgstr "Gedownloade %s is leeg."
+
+#: plugin.py:558
+msgid "Downloaded %s is not a valid ELF binary."
+msgstr "%s is geen geldig ELF-binair bestand."
+
+#: plugin.py:604
+msgid "Downloaded SoftCam.Key is empty."
+msgstr "Gedownloade SoftCam.Key is leeg."
+
+#: plugin.py:608
+msgid "Invalid SoftCam.Key response from server."
+msgstr "Ongeldige SoftCam.Key-reactie van server."
+
+#: plugin.py:761
+msgid "Downloaded CSS file is empty."
+msgstr "Gedownloade CSS-bestand is leeg."
+
+#: plugin.py:765
+msgid "Invalid CSS response from server."
+msgstr "Ongeldige CSS-reactie van server."
+
+#: plugin.py:1181
+msgid "Select Option"
+msgstr "Kies een optie"
+
+#: plugin.py:1185
+msgid "Select"
+msgstr "Kies"
+
+#: plugin.py:1275
+msgid "Free CCcam — %s"
+msgstr "Gratis CCcam — %s"
+
+#: plugin.py:1276
+msgid "Fetching free CCcam line…"
+msgstr "Gratis CCcam-lijn ophalen…"
+
+#: plugin.py:1277
+msgid "Provider: %s"
+msgstr "Aanbieder: %s"
+
+#: plugin.py:1468
+msgid "Free CCcam (TestCline)"
+msgstr "Gratis CCcam (TestCline)"
+
+#: plugin.py:1477
+msgid "Loading captcha, please wait..."
+msgstr "Captcha laden, even geduld..."
+
+#: plugin.py:1481
+msgid "Submit"
+msgstr "Verzend"
+
+#: plugin.py:1484
+msgid "Captcha Answer"
+msgstr "Captcha-antwoord"
+
+#: plugin.py:1534
+msgid "Captcha loaded (image preview unavailable)"
+msgstr "Captcha geladen (voorvertoning niet beschikbaar)"
+
+#: plugin.py:1535 plugin.py:1539
+msgid "Open %s on a PC to see the image"
+msgstr "Open %s op een pc om de afbeelding te bekijken"
+
+#: plugin.py:1538
+msgid "Captcha loaded (preview error: %s)"
+msgstr "Captcha geladen (voorvertoningsfout: %s)"
+
+#: plugin.py:1542
+msgid "Captcha loaded – enter the number"
+msgstr "Captcha geladen – voer het getal in"
+
+#: plugin.py:1543
+msgid "Enter the number you see in the image above"
+msgstr "Voer het getal in dat u hierboven ziet"
+
+#: plugin.py:1546
+msgid "Failed to load captcha"
+msgstr "Laden van captcha mislukt"
+
+#: plugin.py:1550
+msgid ""
+"Failed to load captcha:\n"
+"%s"
+msgstr ""
+"Kan captcha niet laden:\n"
+"%s"
+
+#: plugin.py:1561
+msgid "Captcha is still loading – please wait."
+msgstr "Captcha wordt nog geladen – even geduld."
+
+#: plugin.py:1569
+msgid "Please enter the captcha answer."
+msgstr "Voer het captcha-antwoord in."
+
+#: plugin.py:1574
+msgid "Submitting captcha, please wait..."
+msgstr "Captcha verzenden, even geduld..."
+
+#: plugin.py:1629 plugin.py:2637
+msgid ""
+"Free CCcam added!\n"
+"\n"
+msgstr ""
+"Gratis CCcam toegevoegd!\n"
+"\n"
+
+#: plugin.py:1630 plugin.py:2638
+msgid ""
+"Provider: %s\n"
+msgstr ""
+"Aanbieder: %s\n"
+
+#: plugin.py:1631 plugin.py:2639
+msgid ""
+"File:     %s\n"
+msgstr ""
+"Bestand:   %s\n"
+
+#: plugin.py:1632 plugin.py:2640
+msgid ""
+"Label:    %s\n"
+msgstr ""
+"Label:     %s\n"
+
+#: plugin.py:1633 plugin.py:2643
+msgid ""
+"\n"
+"C-Line:\n"
+"%s\n"
+msgstr ""
+"\n"
+"C-Lijn:\n"
+"%s\n"
+
+#: plugin.py:1634 plugin.py:2644
+msgid ""
+"\n"
+"Restart oscam/ncam to apply."
+msgstr ""
+"\n"
+"Herstart oscam/ncam om toe te passen."
+
+#: plugin.py:1652
+msgid ""
+"Failed to write reader:\n"
+"%s"
+msgstr ""
+"Schrijven van reader mislukt:\n"
+"%s"
+
+#: plugin.py:1661
+msgid "(no hints)"
+msgstr "(geen hints)"
+
+#: plugin.py:1666
+msgid ""
+"Failed to get C-line.\n"
+"\n"
+"Hints: %s\n"
+"\n"
+"Possible reasons:\n"
+"- Wrong captcha answer\n"
+"- Already got a line in last 24h\n"
+"- Captcha expired\n"
+"\n"
+"Try again later or use another provider."
+msgstr ""
+"Ophalen van C-lijn mislukt.\n"
+"\n"
+"Hints: %s\n"
+"\n"
+"Mogelijke oorzaken:\n"
+"- Verkeerd captcha-antwoord\n"
+"- Al een lijn ontvangen in de afgelopen 24 uur\n"
+"- Captcha verlopen\n"
+"\n"
+"Probeer later opnieuw of gebruik een andere aanbieder."
+
+#: plugin.py:1682
+msgid ""
+"Submit failed:\n"
+"%s"
+msgstr ""
+"Verzenden mislukt:\n"
+"%s"
+
+#: plugin.py:1760
+msgid "Add Reader (%s)"
+msgstr "Reader toevoegen (%s)"
+
+#: plugin.py:1778
+msgid "Label"
+msgstr "Label"
+
+#: plugin.py:1779
+msgid "Host"
+msgstr "Host"
+
+#: plugin.py:1780
+msgid "Port"
+msgstr "Poort"
+
+#: plugin.py:1781
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: plugin.py:1782
+msgid "Password"
+msgstr "Wachtwoord"
+
+#: plugin.py:1805
+msgid "All fields are required!"
+msgstr "Alle velden zijn verplicht!"
+
+#: plugin.py:1816
+msgid "Reader added successfully!"
+msgstr "Reader succesvol toegevoegd!"
+
+#: plugin.py:1820
+msgid ""
+"Failed to write file:\n"
+"%s"
+msgstr ""
+"Bestand schrijven mislukt:\n"
+"%s"
+
+#: plugin.py:1985 plugin.py:2023
+msgid "Checking..."
+msgstr "Controleren..."
+
+#: plugin.py:1989
+msgid "Exit"
+msgstr "Sluiten"
+
+#: plugin.py:1990
+msgid "INSTALL EMU"
+msgstr "INST. EMU"
+
+#: plugin.py:1991
+msgid "UPDATE"
+msgstr "BIJWERKEN"
+
+#: plugin.py:1992
+msgid "SETTINGS"
+msgstr "INSTELL."
+
+#: plugin.py:1993
+msgid "READERS"
+msgstr "LEZERS"
+
+#: plugin.py:1994
+msgid "INFO"
+msgstr "INFO"
+
+#: plugin.py:2053
+msgid "Connected"
+msgstr "Verbonden"
+
+#: plugin.py:2055
+msgid "Disconnected"
+msgstr "Niet verbonden"
+
+#: plugin.py:2103
+msgid "Unknown"
+msgstr "Onbekend"
+
+#: plugin.py:2105
+msgid "ON (%s)"
+msgstr "AAN (%s)"
+
+#: plugin.py:2107
+msgid "OFF (Image mode)"
+msgstr "UIT (Image-modus)"
+
+#: plugin.py:2110
+msgid ""
+"Image: %s | Skin: %s\n"
+"Emu Mgr: %s\n"
+"\n"
+"OK     - Emu Manager (Start/Stop/Setup)\n"
+"\n"
+"GREEN  - Install emulator components\n"
+"\n"
+"YELLOW - Update binary, config, key,\n"
+"         CSS, or plugin\n"
+"\n"
+"BLUE   - Plugin Settings (Skin,\n"
+"         Auto-restart, Emu Manager)\n"
+"\n"
+"MENU   - Add reader (manual) or\n"
+"         fetch a free CCcam line"
+msgstr ""
+"Image: %s | Thema: %s\n"
+"Emu Mgr: %s\n"
+"\n"
+"OK     - Emu Manager (Start/Stop/Setup)\n"
+"\n"
+"GROEN  - Installeer emulatoronderdelen\n"
+"\n"
+"GEEL   - Update binair, config, key,\n"
+"         CSS of plugin\n"
+"\n"
+"BLAUW  - Plugin-instellingen (Thema,\n"
+"         Auto-herstart, Emu Manager)\n"
+"\n"
+"MENU   - Reader toevoegen (handmatig) of\n"
+"         gratis CCcam-lijn ophalen"
+
+#: plugin.py:2123
+msgid "0      - Add BISS Key (%s)"
+msgstr "0      - BISS-sleutel (%s)"
+
+#: plugin.py:2125
+msgid "0      - Add BISS Key (BISS channel)"
+msgstr "0      - BISS-sleutel (BISS-zender)"
+
+#: plugin.py:2128
+msgid ""
+"Free CCcam providers:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    returns OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    returns C-line\n"
+"\n"
+"• cccampri.me\n"
+"    returns C-line\n"
+"\n"
+"• cccamsate.com\n"
+"    returns C-line\n"
+"\n"
+"• cccam-premium.pro\n"
+"    returns C-line\n"
+"\n"
+"• testcline.com\n"
+"    captcha (manual entry)"
+msgstr ""
+"Gratis CCcam-aanbieders:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    geeft OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    geeft C-lijn\n"
+"\n"
+"• cccampri.me\n"
+"    geeft C-lijn\n"
+"\n"
+"• cccamsate.com\n"
+"    geeft C-lijn\n"
+"\n"
+"• cccam-premium.pro\n"
+"    geeft C-lijn\n"
+"\n"
+"• testcline.com\n"
+"    captcha (handmatige invoer)"
+
+#: plugin.py:2152
+msgid "Installing Emulators (Emu Manager)"
+msgstr "Emulators installeren (Emu Manager)"
+
+#: plugin.py:2153
+msgid ""
+"Downloading emubin.tar.gz -> %s\n"
+"Downloading emuconfig.tar.gz -> %s..."
+msgstr ""
+"emubin.tar.gz -> %s downloaden\n"
+"emuconfig.tar.gz -> %s downloaden..."
+
+#: plugin.py:2160 plugin.py:2240
+msgid "Image not recognized. Cannot proceed."
+msgstr "Image niet herkend. Kan niet doorgaan."
+
+#: plugin.py:2172
+msgid "Downloading script package..."
+msgstr "Scriptpakket downloaden..."
+
+#: plugin.py:2175
+msgid "Downloading binary package..."
+msgstr "Binair pakket downloaden..."
+
+#: plugin.py:2178
+msgid "Downloading config package..."
+msgstr "Configpakket downloaden..."
+
+#: plugin.py:2182
+msgid ""
+"Download failed:\n"
+"%s"
+msgstr ""
+"Download mislukt:\n"
+"%s"
+
+#: plugin.py:2191
+msgid ""
+"Extraction failed:\n"
+"%s"
+msgstr ""
+"Uitpakken mislukt:\n"
+"%s"
+
+#: plugin.py:2201
+msgid "Installation completed successfully!"
+msgstr "Installatie succesvol voltooid!"
+
+#: plugin.py:2207
+msgid "Update Binary Files (oscam/ncam)"
+msgstr "Binaire bestanden bijwerken (oscam/ncam)"
+
+#: plugin.py:2208
+msgid "Update Config Files"
+msgstr "Configuratiebestanden bijwerken"
+
+#: plugin.py:2209
+msgid "Update SoftCam.Key"
+msgstr "SoftCam.Key bijwerken"
+
+#: plugin.py:2210
+msgid "Download OSCam WebIF CSS Style"
+msgstr "OSCam WebIF CSS-stijl downloaden"
+
+#: plugin.py:2211
+msgid "Update Plugin (online)"
+msgstr "Plugin bijwerken (online)"
+
+#: plugin.py:2215
+msgid "Select what to update"
+msgstr "Selecteer wat u wilt bijwerken"
+
+#: plugin.py:2249
+msgid "Both (oscam-icam & ncam-icam)"
+msgstr "Beide (oscam-icam & ncam-icam)"
+
+#: plugin.py:2253
+msgid "Select binary to update (%s)"
+msgstr "Selecteer bij te werken binair bestand (%s)"
+
+#: plugin.py:2269
+msgid "Updating Config Files"
+msgstr "Configuratiebestanden bijwerken"
+
+#: plugin.py:2270
+msgid "Downloading emuconfig.tar.gz to %s..."
+msgstr "emuconfig.tar.gz downloaden naar %s..."
+
+#: plugin.py:2282
+msgid "Updating SoftCam.Key"
+msgstr "SoftCam.Key bijwerken"
+
+#: plugin.py:2283
+msgid "Downloading SoftCam.Key..."
+msgstr "SoftCam.Key downloaden..."
+
+#: plugin.py:2290
+msgid "OSCam WebIF CSS Styles"
+msgstr "OSCam WebIF CSS-stijlen"
+
+#: plugin.py:2291
+msgid "Fetching available OSCam WebIF CSS styles..."
+msgstr "Beschikbare OSCam WebIF CSS-stijlen ophalen..."
+
+#: plugin.py:2311
+msgid "Updating Binary Files"
+msgstr "Binaire bestanden bijwerken"
+
+#: plugin.py:2312
+msgid "Downloading %s to %s..."
+msgstr "%s downloaden naar %s..."
+
+#: plugin.py:2323
+msgid ""
+"Failed to load CSS styles:\n"
+"%s"
+msgstr ""
+"Laden van CSS-stijlen mislukt:\n"
+"%s"
+
+#: plugin.py:2331
+msgid "No CSS styles found."
+msgstr "Geen CSS-stijlen gevonden."
+
+#: plugin.py:2338
+msgid "Select OSCam WebIF CSS Style"
+msgstr "Selecteer OSCam WebIF CSS-stijl"
+
+#: plugin.py:2348
+msgid "All OSCam config folders (%d)"
+msgstr "Alle OSCam-configmappen (%d)"
+
+#: plugin.py:2353
+msgid "Download CSS to which OSCam folder?"
+msgstr "Naar welke OSCam-map CSS downloaden?"
+
+#: plugin.py:2369
+msgid "Downloading OSCam WebIF CSS"
+msgstr "OSCam WebIF CSS downloaden"
+
+#: plugin.py:2370
+msgid "Downloading %s..."
+msgstr "%s downloaden..."
+
+#: plugin.py:2381
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr ""
+"Update mislukt:\n"
+"%s"
+
+#: plugin.py:2390 plugin.py:2700
+msgid "Auto-restarted: %s"
+msgstr "Automatisch herstart: %s"
+
+#: plugin.py:2393
+msgid "Restart OSCam to apply."
+msgstr "Herstart OSCam om toe te passen."
+
+#: plugin.py:2394 plugin.py:2702
+msgid "Restart your softcam to apply."
+msgstr "Herstart uw softcam om toe te passen."
+
+#: plugin.py:2403
+msgid "%s (%d bytes)"
+msgstr "%s (%d bytes)"
+
+#: plugin.py:2407 plugin.py:2457
+msgid "(none)"
+msgstr "(geen)"
+
+#: plugin.py:2408
+msgid ""
+"Binary files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files:  %s\n"
+"\n"
+"%s"
+msgstr ""
+"Binaire bestanden succesvol bijgewerkt!\n"
+"\n"
+"Doel:      %s\n"
+"Bestanden: %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2417
+msgid ""
+"Config files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files updated: %d\n"
+"\n"
+"%s"
+msgstr ""
+"Configuratiebestanden succesvol bijgewerkt!\n"
+"\n"
+"Doel:               %s\n"
+"Bijgewerkte best.:  %d\n"
+"\n"
+"%s"
+
+#: plugin.py:2427
+msgid ""
+"SoftCam.Key updated successfully! (%d bytes)\n"
+"\n"
+"Updated paths:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"SoftCam.Key succesvol bijgewerkt! (%d bytes)\n"
+"\n"
+"Bijgewerkte paden:\n"
+"%s\n"
+"\n"
+"%s"
+
+#: plugin.py:2438
+msgid ""
+"OSCam WebIF CSS downloaded successfully!\n"
+"\n"
+"Style: %s (%d bytes)\n"
+"Saved to:\n"
+"%s"
+msgstr ""
+"OSCam WebIF CSS succesvol gedownload!\n"
+"\n"
+"Stijl: %s (%d bytes)\n"
+"Opgeslagen in:\n"
+"%s"
+
+#: plugin.py:2445
+msgid ""
+"\n"
+"\n"
+"Updated httpcss in:\n"
+"%s"
+msgstr ""
+"\n"
+"\n"
+"httpcss bijgewerkt in:\n"
+"%s"
+
+#: plugin.py:2452
+msgid ""
+"Emulator components installed (Emu Manager mode)!\n"
+"\n"
+"Binaries (%s):\n"
+"  %s\n"
+"\n"
+"Config (%s):\n"
+"  %d files\n"
+"\n"
+"Press OK in EmuInstaller to start your SoftCam."
+msgstr ""
+"Emulatoronderdelen geïnstalleerd (Emu Manager-modus)!\n"
+"\n"
+"Binaire bestanden (%s):\n"
+"  %s\n"
+"\n"
+"Configuratie (%s):\n"
+"  %d bestanden\n"
+"\n"
+"Druk op OK in EmuInstaller om uw SoftCam te starten."
+
+#: plugin.py:2459
+msgid "Update completed successfully!"
+msgstr "Update succesvol voltooid!"
+
+#: plugin.py:2468
+msgid "Select softcam"
+msgstr "Selecteer softcam"
+
+#: plugin.py:2474
+msgid "NewCamd (mgcamd)"
+msgstr "NewCamd (mgcamd)"
+
+#: plugin.py:2477
+msgid "Select reader type"
+msgstr "Selecteer type reader"
+
+#: plugin.py:2492
+msgid "Add BISS Key        (current BISS channel)"
+msgstr "BISS-sleutel        (huidige BISS-zender)"
+
+#: plugin.py:2494
+msgid "Add Reader          (manual CCcam / NewCamd)"
+msgstr "Reader toevoegen    (handmatig CCcam / NewCamd)"
+
+#: plugin.py:2495
+msgid "CCCamIPTV.tv        (returns OSCam reader)"
+msgstr "CCCamIPTV.tv        (geeft OSCam reader)"
+
+#: plugin.py:2496
+msgid "cccam.net           (returns C-line, converted)"
+msgstr "cccam.net           (geeft C-lijn, geconverteerd)"
+
+#: plugin.py:2497
+msgid "cccampri.me         (returns C-line, converted)"
+msgstr "cccampri.me         (geeft C-lijn, geconverteerd)"
+
+#: plugin.py:2498
+msgid "cccamsate.com       (returns C-line, converted)"
+msgstr "cccamsate.com       (geeft C-lijn, geconverteerd)"
+
+#: plugin.py:2499
+msgid "cccam-premium.pro   (returns C-line, converted)"
+msgstr "cccam-premium.pro   (geeft C-lijn, geconverteerd)"
+
+#: plugin.py:2500
+msgid "testcline.com       (captcha – manual entry)"
+msgstr "testcline.com       (captcha – handmatige invoer)"
+
+#: plugin.py:2508
+msgid "Readers & Free CCcam"
+msgstr "Readers & Gratis CCcam"
+
+#: plugin.py:2533
+msgid ""
+"Could not detect oscam or ncam config directory.\n"
+"\n"
+"Make sure oscam/ncam is running (version file in /var/volatile/tmp/.oscam/ or .ncam/)."
+msgstr ""
+"Kan oscam- of ncam-configuratiemap niet detecteren.\n"
+"\n"
+"Zorg ervoor dat oscam/ncam actief is (versiebestand in /var/volatile/tmp/.oscam/ of .ncam/)."
+
+#: plugin.py:2546
+msgid "Add free CCcam to which softcam?"
+msgstr "Gratis CCcam toevoegen aan welke softcam?"
+
+#: plugin.py:2601
+msgid ""
+"Failed to fetch free CCcam:\n"
+"%s"
+msgstr ""
+"Ophalen van gratis CCcam mislukt:\n"
+"%s"
+
+#: plugin.py:2606
+msgid "No data returned from provider."
+msgstr "Geen gegevens ontvangen van aanbieder."
+
+#: plugin.py:2612
+msgid "unknown"
+msgstr "onbekend"
+
+#: plugin.py:2617
+msgid "Server did not return a C-line or an OSCam block"
+msgstr "Server gaf geen C-lijn of OSCam-blok terug"
+
+#: plugin.py:2621
+msgid ""
+"Failed to process line:\n"
+"%s"
+msgstr ""
+"Verwerken van lijn mislukt:\n"
+"%s"
+
+#: plugin.py:2632
+msgid ""
+"Failed to write %s:\n"
+"%s"
+msgstr ""
+"Schrijven naar %s mislukt:\n"
+"%s"
+
+#: plugin.py:2641
+msgid ""
+"Updated:  %s\n"
+msgstr ""
+"Bijgew.:   %s\n"
+
+#: plugin.py:2659
+msgid "No active TV channel detected."
+msgstr "Geen actief tv-kanaal gedetecteerd."
+
+#: plugin.py:2670
+msgid ""
+"Current channel is not BISS encrypted.\n"
+"\n"
+"Channel: %s\n"
+"Detected CAIDs: %s\n"
+"(BISS requires CAID 2600)"
+msgstr ""
+"Huidige zender is niet BISS-versleuteld.\n"
+"\n"
+"Zender: %s\n"
+"Gedetecteerde CAID's: %s\n"
+"(BISS vereist CAID 2600)"
+
+#: plugin.py:2691
+msgid ""
+"Failed to save BISS key:\n"
+"%s"
+msgstr ""
+"Opslaan van BISS-sleutel mislukt:\n"
+"%s"
+
+#: plugin.py:2703
+msgid ""
+"BISS key saved!\n"
+"\n"
+"Channel: %s (%s)\n"
+"Key:     %s\n"
+"Entry:   %s\n"
+"\n"
+"%s"
+msgstr ""
+"BISS-sleutel opgeslagen!\n"
+"\n"
+"Zender:  %s (%s)\n"
+"Sleutel: %s\n"
+"Regel:   %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2741
+msgid "Applying BISS Key"
+msgstr "BISS-sleutel toepassen"
+
+#: plugin.py:2742
+msgid "Saving BISS key to SoftCam.Key and restarting Emu..."
+msgstr "BISS-sleutel opslaan in SoftCam.Key en Emu herstarten..."
+
+#: plugin.py:2789
+msgid "Install/Update emulator components + add readers"
+msgstr "Emulatoronderdelen installeren/bijwerken + readers"
+
+#: plugin.py:2800
+msgid "Add BISS Key (EmuInstaller)"
+msgstr "BISS-sleutel toevoegen (EmuInstaller)"
+
+#: plugin.py:2801
+msgid "Add BISS key for current channel and restart Emu"
+msgstr "BISS-sleutel voor huidige zender toevoegen en Emu herstarten"
+
+#: plugin.py:2811
+msgid "Start, stop, restart SoftCams (EmuInstaller)"
+msgstr "Start, stop, herstart SoftCams (EmuInstaller)"
+
+#: plugin.py:2820
+msgid "Restart softcam"
+msgstr "Softcam herstarten"
+
+#: plugin.py:2821
+msgid "Restart active softcam (EmuInstaller)"
+msgstr "Actieve softcam herstarten (EmuInstaller)"

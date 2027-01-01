@@ -1,0 +1,1151 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026 EmuInstaller
+# This file is distributed under the same license as the EmuInstaller package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: EmuInstaller 1.6\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-14 18:35+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme.py:24
+msgid "Cyber Cyan"
+msgstr ""
+
+#: theme.py:25
+msgid "Royal Gold"
+msgstr ""
+
+#: theme.py:26
+msgid "Emerald Green"
+msgstr ""
+
+#: theme.py:27
+msgid "Neon Purple"
+msgstr ""
+
+#: theme.py:28
+msgid "Crimson Red"
+msgstr ""
+
+#: updater.py:149
+msgid "Invalid update response from server."
+msgstr ""
+
+#: updater.py:171
+msgid "%s is up to date."
+msgstr ""
+
+#: updater.py:181
+msgid ""
+"New update available for %s!\n"
+"\n"
+"• Current Version: %s\n"
+"• Latest Version:  v%s\n"
+"\n"
+msgstr ""
+
+#: updater.py:187 updater.py:284
+msgid ""
+"What's New:\n"
+"%s\n"
+"\n"
+msgstr ""
+
+#: updater.py:188 updater.py:285
+msgid "Do you want to install this update now?"
+msgstr ""
+
+#: updater.py:200
+msgid ""
+"%s is up to date.\n"
+"\n"
+"Current Version: %s\n"
+"Latest Version:  %s"
+msgstr ""
+
+#: updater.py:215
+msgid ""
+"Update check failed:\n"
+"%s"
+msgstr ""
+
+#: updater.py:236
+msgid "Updating %s"
+msgstr ""
+
+#: updater.py:251
+msgid ""
+"%s updated successfully!\n"
+"Please restart Enigma2 (GUI)."
+msgstr ""
+
+#: updater.py:257
+msgid "Update installation failed. Please check your internet connection."
+msgstr ""
+
+#: updater.py:269
+msgid ""
+"%s update finished!\n"
+"Please restart Enigma2 (GUI) to apply changes."
+msgstr ""
+
+#: updater.py:280
+msgid ""
+"Update Available: v%s (Current: %s)\n"
+"\n"
+msgstr ""
+
+#: updater.py:294
+msgid ""
+"%s (v%s)\n"
+"\n"
+"Status: Up to date\n"
+"GitHub: %s"
+msgstr ""
+
+#: emu_manager.py:399
+msgid "No SoftCam selected."
+msgstr ""
+
+#: emu_manager.py:403
+msgid ""
+"SoftCam binary not found:\n"
+"%s"
+msgstr ""
+
+#: emu_manager.py:848
+msgid ""
+"Emu Manager is currently disabled.\n"
+"Enable it in EmuInstaller -> OK -> Setup."
+msgstr ""
+
+#: emu_manager.py:857
+msgid "No active SoftCam selected in Emu Manager."
+msgstr ""
+
+#: emu_manager.py:867
+msgid "Restarted %s"
+msgstr ""
+
+#: emu_manager.py:874
+msgid ""
+"Failed to restart %s:\n"
+"%s"
+msgstr ""
+
+#: emu_manager.py:1011 plugin.py:2810
+msgid "Emu Manager"
+msgstr ""
+
+#: emu_manager.py:1019
+msgid "Stop"
+msgstr ""
+
+#: emu_manager.py:1020
+msgid "Start"
+msgstr ""
+
+#: emu_manager.py:1021
+msgid "Restart"
+msgstr ""
+
+#: emu_manager.py:1022
+msgid "Setup"
+msgstr ""
+
+#: emu_manager.py:1099
+msgid "Active (Running)"
+msgstr ""
+
+#: emu_manager.py:1101
+msgid "Selected (Stopped)"
+msgstr ""
+
+#: emu_manager.py:1103
+msgid "Inactive"
+msgstr ""
+
+#: emu_manager.py:1106
+msgid "(No binaries in %s)"
+msgstr ""
+
+#: emu_manager.py:1108
+msgid "Press GREEN in main menu to install"
+msgstr ""
+
+#: emu_manager.py:1116
+msgid "Manager: ENABLED"
+msgstr ""
+
+#: emu_manager.py:1120
+msgid "Manager: DISABLED"
+msgstr ""
+
+#: emu_manager.py:1130
+msgid "Self-managed (All images)"
+msgstr ""
+
+#: emu_manager.py:1130
+msgid "Disabled (Image mode)"
+msgstr ""
+
+#: emu_manager.py:1131 plugin.py:2667
+msgid "None"
+msgstr ""
+
+#: emu_manager.py:1133
+msgid "Mode:     %s"
+msgstr ""
+
+#: emu_manager.py:1134
+msgid "Bin Dir:  %s"
+msgstr ""
+
+#: emu_manager.py:1135
+msgid "Cfg Dir:  %s"
+msgstr ""
+
+#: emu_manager.py:1136
+msgid "Selected: %s"
+msgstr ""
+
+#: emu_manager.py:1137
+msgid "Running:  %s"
+msgstr ""
+
+#: emu_manager.py:1139
+msgid "ECM Info:"
+msgstr ""
+
+#: emu_manager.py:1140
+msgid "(No active ECM info)"
+msgstr ""
+
+#: emu_manager.py:1196
+msgid ""
+"Emu Manager error:\n"
+"%s"
+msgstr ""
+
+#: emu_manager.py:1215
+msgid ""
+"Emu Manager is disabled.\n"
+"\n"
+"Enable self-managed Emu Manager and start %s?"
+msgstr ""
+
+#: emu_manager.py:1232
+msgid "Restarting %s..."
+msgstr ""
+
+#: emu_manager.py:1232
+msgid "Starting %s..."
+msgstr ""
+
+#: emu_manager.py:1233
+msgid "Restarted %s successfully."
+msgstr ""
+
+#: emu_manager.py:1233
+msgid "Started %s successfully."
+msgstr ""
+
+#: emu_manager.py:1245
+msgid ""
+"No SoftCam binary available in %s.\n"
+"Install binaries first (GREEN in main menu)."
+msgstr ""
+
+#: emu_manager.py:1263
+msgid "No SoftCam selected or running."
+msgstr ""
+
+#: emu_manager.py:1286
+msgid "No running SoftCam to stop."
+msgstr ""
+
+#: emu_manager.py:1299
+msgid "Stopped %s."
+msgstr ""
+
+#: emu_manager.py:1301
+msgid "Stopping %s..."
+msgstr ""
+
+#: emu_manager.py:1394
+msgid "Plugin Settings"
+msgstr ""
+
+#: emu_manager.py:1399 biss_manager.py:1063 biss_manager.py:1071 plugin.py:1184 plugin.py:1480 plugin.py:1786
+msgid "Cancel"
+msgstr ""
+
+#: emu_manager.py:1400 plugin.py:1787
+msgid "Save"
+msgstr ""
+
+#: emu_manager.py:1415
+msgid "Skin color style"
+msgstr ""
+
+#: emu_manager.py:1416
+msgid "Auto restart Emu after update"
+msgstr ""
+
+#: emu_manager.py:1417
+msgid "Enable Emu Manager (self-managed)"
+msgstr ""
+
+#: emu_manager.py:1418
+msgid "SoftCam binaries directory"
+msgstr ""
+
+#: emu_manager.py:1419
+msgid "SoftCam config directory"
+msgstr ""
+
+#: emu_manager.py:1420
+msgid "Show 'Restart softcam' in extensions"
+msgstr ""
+
+#: emu_manager.py:1462
+msgid ""
+"Failed to create directory:\n"
+"%s"
+msgstr ""
+
+#: biss_manager.py:148
+msgid "Invalid BISS key length (%d). Enter 16 hex digits (or 12 without checksums)."
+msgstr ""
+
+#: biss_manager.py:216 biss_manager.py:1011
+msgid "Unknown Channel"
+msgstr ""
+
+#: biss_manager.py:504
+msgid "< Back"
+msgstr ""
+
+#: biss_manager.py:505
+msgid "CLR"
+msgstr ""
+
+#: biss_manager.py:506
+msgid "HIST"
+msgstr ""
+
+#: biss_manager.py:507
+msgid "OK"
+msgstr ""
+
+#: biss_manager.py:918
+msgid "Add BISS Key"
+msgstr ""
+
+#: biss_manager.py:1016
+msgid "Channel: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+msgstr ""
+
+#: biss_manager.py:1064
+msgid "Restore"
+msgstr ""
+
+#: biss_manager.py:1065
+msgid "Delete"
+msgstr ""
+
+#: biss_manager.py:1066
+msgid "Keys"
+msgstr ""
+
+#: biss_manager.py:1067
+msgid "UP/DOWN: Select Key  |  OK/GREEN: Restore  |  YELLOW: Delete  |  LEFT: Keys"
+msgstr ""
+
+#: biss_manager.py:1072
+msgid "OK / Save"
+msgstr ""
+
+#: biss_manager.py:1073
+msgid "Clear"
+msgstr ""
+
+#: biss_manager.py:1074
+msgid "Saved Keys"
+msgstr ""
+
+#: biss_manager.py:1076
+msgid "Arrows: Navigate  |  RIGHT: Saved Keys  |  0-9: Digit  |  OK: Press Key"
+msgstr ""
+
+#: biss_manager.py:1080
+msgid "Arrows: Navigate  |  0-9: Quick Digit  |  OK: Press Key  |  GREEN: Save"
+msgstr ""
+
+#: biss_manager.py:1085
+msgid "%d / 16 hex"
+msgstr ""
+
+#: biss_manager.py:1144
+msgid "Saved Keys (0/10)"
+msgstr ""
+
+#: biss_manager.py:1144
+msgid "Saved Keys (%d/10)"
+msgstr ""
+
+#: biss_manager.py:1149
+msgid ""
+"No saved BISS keys yet.\n"
+"Save a key to store it here."
+msgstr ""
+
+#: biss_manager.py:1164
+msgid "OK: Restore  |  YELLOW: Delete"
+msgstr ""
+
+#: biss_manager.py:1326
+msgid "No saved BISS keys yet."
+msgstr ""
+
+#: plugin.py:138
+msgid ""
+"%s v%s\n"
+"Created by MNASR\n"
+"Supported images: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK button: Emu Manager (Start/Stop/Restart/Setup)\n"
+"Yellow button: Update binary / config / SoftCam.Key / CSS / plugin\n"
+"Blue button: Plugin Settings (Skin, Auto-restart, Emu Mgr)\n"
+"Menu button: Add reader (manual) or fetch free CCcam:\n"
+"  - CCCamIPTV.tv       (returns OSCam reader)\n"
+"  - cccam.net          (returns C-line, converted)\n"
+"  - cccampri.me        (returns C-line, converted)\n"
+"  - cccamsate.com      (returns C-line, converted)\n"
+"  - cccam-premium.pro  (returns C-line, converted)\n"
+"  - testcline.com      (captcha – manual entry)"
+msgstr ""
+
+#: plugin.py:381
+msgid "opkg not found. Cannot install from feed."
+msgstr ""
+
+#: plugin.py:385
+msgid "Updating package list..."
+msgstr ""
+
+#: plugin.py:389
+msgid "opkg update failed. Continuing anyway..."
+msgstr ""
+
+#: plugin.py:391
+msgid "Installing softcam-support and libdvbcsa..."
+msgstr ""
+
+#: plugin.py:396
+msgid "softcam-support and libdvbcsa installed successfully."
+msgstr ""
+
+#: plugin.py:399
+msgid ""
+"softcam-support or libdvbcsa not found in feed.\n"
+"Continuing..."
+msgstr ""
+
+#: plugin.py:402
+msgid "Error installing from feed: %s"
+msgstr ""
+
+#: plugin.py:541
+msgid "No binary selected."
+msgstr ""
+
+#: plugin.py:554
+msgid "Downloaded %s is empty."
+msgstr ""
+
+#: plugin.py:558
+msgid "Downloaded %s is not a valid ELF binary."
+msgstr ""
+
+#: plugin.py:604
+msgid "Downloaded SoftCam.Key is empty."
+msgstr ""
+
+#: plugin.py:608
+msgid "Invalid SoftCam.Key response from server."
+msgstr ""
+
+#: plugin.py:761
+msgid "Downloaded CSS file is empty."
+msgstr ""
+
+#: plugin.py:765
+msgid "Invalid CSS response from server."
+msgstr ""
+
+#: plugin.py:1181
+msgid "Select Option"
+msgstr ""
+
+#: plugin.py:1185
+msgid "Select"
+msgstr ""
+
+#: plugin.py:1275
+msgid "Free CCcam — %s"
+msgstr ""
+
+#: plugin.py:1276
+msgid "Fetching free CCcam line…"
+msgstr ""
+
+#: plugin.py:1277
+msgid "Provider: %s"
+msgstr ""
+
+#: plugin.py:1468
+msgid "Free CCcam (TestCline)"
+msgstr ""
+
+#: plugin.py:1477
+msgid "Loading captcha, please wait..."
+msgstr ""
+
+#: plugin.py:1481
+msgid "Submit"
+msgstr ""
+
+#: plugin.py:1484
+msgid "Captcha Answer"
+msgstr ""
+
+#: plugin.py:1534
+msgid "Captcha loaded (image preview unavailable)"
+msgstr ""
+
+#: plugin.py:1535 plugin.py:1539
+msgid "Open %s on a PC to see the image"
+msgstr ""
+
+#: plugin.py:1538
+msgid "Captcha loaded (preview error: %s)"
+msgstr ""
+
+#: plugin.py:1542
+msgid "Captcha loaded – enter the number"
+msgstr ""
+
+#: plugin.py:1543
+msgid "Enter the number you see in the image above"
+msgstr ""
+
+#: plugin.py:1546
+msgid "Failed to load captcha"
+msgstr ""
+
+#: plugin.py:1550
+msgid ""
+"Failed to load captcha:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:1561
+msgid "Captcha is still loading – please wait."
+msgstr ""
+
+#: plugin.py:1569
+msgid "Please enter the captcha answer."
+msgstr ""
+
+#: plugin.py:1574
+msgid "Submitting captcha, please wait..."
+msgstr ""
+
+#: plugin.py:1629 plugin.py:2637
+msgid ""
+"Free CCcam added!\n"
+"\n"
+msgstr ""
+
+#: plugin.py:1630 plugin.py:2638
+msgid ""
+"Provider: %s\n"
+msgstr ""
+
+#: plugin.py:1631 plugin.py:2639
+msgid ""
+"File:     %s\n"
+msgstr ""
+
+#: plugin.py:1632 plugin.py:2640
+msgid ""
+"Label:    %s\n"
+msgstr ""
+
+#: plugin.py:1633 plugin.py:2643
+msgid ""
+"\n"
+"C-Line:\n"
+"%s\n"
+msgstr ""
+
+#: plugin.py:1634 plugin.py:2644
+msgid ""
+"\n"
+"Restart oscam/ncam to apply."
+msgstr ""
+
+#: plugin.py:1652
+msgid ""
+"Failed to write reader:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:1661
+msgid "(no hints)"
+msgstr ""
+
+#: plugin.py:1666
+msgid ""
+"Failed to get C-line.\n"
+"\n"
+"Hints: %s\n"
+"\n"
+"Possible reasons:\n"
+"- Wrong captcha answer\n"
+"- Already got a line in last 24h\n"
+"- Captcha expired\n"
+"\n"
+"Try again later or use another provider."
+msgstr ""
+
+#: plugin.py:1682
+msgid ""
+"Submit failed:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:1760
+msgid "Add Reader (%s)"
+msgstr ""
+
+#: plugin.py:1778
+msgid "Label"
+msgstr ""
+
+#: plugin.py:1779
+msgid "Host"
+msgstr ""
+
+#: plugin.py:1780
+msgid "Port"
+msgstr ""
+
+#: plugin.py:1781
+msgid "Username"
+msgstr ""
+
+#: plugin.py:1782
+msgid "Password"
+msgstr ""
+
+#: plugin.py:1805
+msgid "All fields are required!"
+msgstr ""
+
+#: plugin.py:1816
+msgid "Reader added successfully!"
+msgstr ""
+
+#: plugin.py:1820
+msgid ""
+"Failed to write file:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:1985 plugin.py:2023
+msgid "Checking..."
+msgstr ""
+
+#: plugin.py:1989
+msgid "Exit"
+msgstr ""
+
+#: plugin.py:1990
+msgid "INSTALL EMU"
+msgstr ""
+
+#: plugin.py:1991
+msgid "UPDATE"
+msgstr ""
+
+#: plugin.py:1992
+msgid "SETTINGS"
+msgstr ""
+
+#: plugin.py:1993
+msgid "READERS"
+msgstr ""
+
+#: plugin.py:1994
+msgid "INFO"
+msgstr ""
+
+#: plugin.py:2053
+msgid "Connected"
+msgstr ""
+
+#: plugin.py:2055
+msgid "Disconnected"
+msgstr ""
+
+#: plugin.py:2103
+msgid "Unknown"
+msgstr ""
+
+#: plugin.py:2105
+msgid "ON (%s)"
+msgstr ""
+
+#: plugin.py:2107
+msgid "OFF (Image mode)"
+msgstr ""
+
+#: plugin.py:2110
+msgid ""
+"Image: %s | Skin: %s\n"
+"Emu Mgr: %s\n"
+"\n"
+"OK     - Emu Manager (Start/Stop/Setup)\n"
+"\n"
+"GREEN  - Install emulator components\n"
+"\n"
+"YELLOW - Update binary, config, key,\n"
+"         CSS, or plugin\n"
+"\n"
+"BLUE   - Plugin Settings (Skin,\n"
+"         Auto-restart, Emu Manager)\n"
+"\n"
+"MENU   - Add reader (manual) or\n"
+"         fetch a free CCcam line"
+msgstr ""
+
+#: plugin.py:2123
+msgid "0      - Add BISS Key (%s)"
+msgstr ""
+
+#: plugin.py:2125
+msgid "0      - Add BISS Key (BISS channel)"
+msgstr ""
+
+#: plugin.py:2128
+msgid ""
+"Free CCcam providers:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    returns OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    returns C-line\n"
+"\n"
+"• cccampri.me\n"
+"    returns C-line\n"
+"\n"
+"• cccamsate.com\n"
+"    returns C-line\n"
+"\n"
+"• cccam-premium.pro\n"
+"    returns C-line\n"
+"\n"
+"• testcline.com\n"
+"    captcha (manual entry)"
+msgstr ""
+
+#: plugin.py:2152
+msgid "Installing Emulators (Emu Manager)"
+msgstr ""
+
+#: plugin.py:2153
+msgid ""
+"Downloading emubin.tar.gz -> %s\n"
+"Downloading emuconfig.tar.gz -> %s..."
+msgstr ""
+
+#: plugin.py:2160 plugin.py:2240
+msgid "Image not recognized. Cannot proceed."
+msgstr ""
+
+#: plugin.py:2172
+msgid "Downloading script package..."
+msgstr ""
+
+#: plugin.py:2175
+msgid "Downloading binary package..."
+msgstr ""
+
+#: plugin.py:2178
+msgid "Downloading config package..."
+msgstr ""
+
+#: plugin.py:2182
+msgid ""
+"Download failed:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2191
+msgid ""
+"Extraction failed:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2201
+msgid "Installation completed successfully!"
+msgstr ""
+
+#: plugin.py:2207
+msgid "Update Binary Files (oscam/ncam)"
+msgstr ""
+
+#: plugin.py:2208
+msgid "Update Config Files"
+msgstr ""
+
+#: plugin.py:2209
+msgid "Update SoftCam.Key"
+msgstr ""
+
+#: plugin.py:2210
+msgid "Download OSCam WebIF CSS Style"
+msgstr ""
+
+#: plugin.py:2211
+msgid "Update Plugin (online)"
+msgstr ""
+
+#: plugin.py:2215
+msgid "Select what to update"
+msgstr ""
+
+#: plugin.py:2249
+msgid "Both (oscam-icam & ncam-icam)"
+msgstr ""
+
+#: plugin.py:2253
+msgid "Select binary to update (%s)"
+msgstr ""
+
+#: plugin.py:2269
+msgid "Updating Config Files"
+msgstr ""
+
+#: plugin.py:2270
+msgid "Downloading emuconfig.tar.gz to %s..."
+msgstr ""
+
+#: plugin.py:2282
+msgid "Updating SoftCam.Key"
+msgstr ""
+
+#: plugin.py:2283
+msgid "Downloading SoftCam.Key..."
+msgstr ""
+
+#: plugin.py:2290
+msgid "OSCam WebIF CSS Styles"
+msgstr ""
+
+#: plugin.py:2291
+msgid "Fetching available OSCam WebIF CSS styles..."
+msgstr ""
+
+#: plugin.py:2311
+msgid "Updating Binary Files"
+msgstr ""
+
+#: plugin.py:2312
+msgid "Downloading %s to %s..."
+msgstr ""
+
+#: plugin.py:2323
+msgid ""
+"Failed to load CSS styles:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2331
+msgid "No CSS styles found."
+msgstr ""
+
+#: plugin.py:2338
+msgid "Select OSCam WebIF CSS Style"
+msgstr ""
+
+#: plugin.py:2348
+msgid "All OSCam config folders (%d)"
+msgstr ""
+
+#: plugin.py:2353
+msgid "Download CSS to which OSCam folder?"
+msgstr ""
+
+#: plugin.py:2369
+msgid "Downloading OSCam WebIF CSS"
+msgstr ""
+
+#: plugin.py:2370
+msgid "Downloading %s..."
+msgstr ""
+
+#: plugin.py:2381
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2390 plugin.py:2700
+msgid "Auto-restarted: %s"
+msgstr ""
+
+#: plugin.py:2393
+msgid "Restart OSCam to apply."
+msgstr ""
+
+#: plugin.py:2394 plugin.py:2702
+msgid "Restart your softcam to apply."
+msgstr ""
+
+#: plugin.py:2403
+msgid "%s (%d bytes)"
+msgstr ""
+
+#: plugin.py:2407 plugin.py:2457
+msgid "(none)"
+msgstr ""
+
+#: plugin.py:2408
+msgid ""
+"Binary files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files:  %s\n"
+"\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2417
+msgid ""
+"Config files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files updated: %d\n"
+"\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2427
+msgid ""
+"SoftCam.Key updated successfully! (%d bytes)\n"
+"\n"
+"Updated paths:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2438
+msgid ""
+"OSCam WebIF CSS downloaded successfully!\n"
+"\n"
+"Style: %s (%d bytes)\n"
+"Saved to:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2445
+msgid ""
+"\n"
+"\n"
+"Updated httpcss in:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2452
+msgid ""
+"Emulator components installed (Emu Manager mode)!\n"
+"\n"
+"Binaries (%s):\n"
+"  %s\n"
+"\n"
+"Config (%s):\n"
+"  %d files\n"
+"\n"
+"Press OK in EmuInstaller to start your SoftCam."
+msgstr ""
+
+#: plugin.py:2459
+msgid "Update completed successfully!"
+msgstr ""
+
+#: plugin.py:2468
+msgid "Select softcam"
+msgstr ""
+
+#: plugin.py:2474
+msgid "NewCamd (mgcamd)"
+msgstr ""
+
+#: plugin.py:2477
+msgid "Select reader type"
+msgstr ""
+
+#: plugin.py:2492
+msgid "Add BISS Key        (current BISS channel)"
+msgstr ""
+
+#: plugin.py:2494
+msgid "Add Reader          (manual CCcam / NewCamd)"
+msgstr ""
+
+#: plugin.py:2495
+msgid "CCCamIPTV.tv        (returns OSCam reader)"
+msgstr ""
+
+#: plugin.py:2496
+msgid "cccam.net           (returns C-line, converted)"
+msgstr ""
+
+#: plugin.py:2497
+msgid "cccampri.me         (returns C-line, converted)"
+msgstr ""
+
+#: plugin.py:2498
+msgid "cccamsate.com       (returns C-line, converted)"
+msgstr ""
+
+#: plugin.py:2499
+msgid "cccam-premium.pro   (returns C-line, converted)"
+msgstr ""
+
+#: plugin.py:2500
+msgid "testcline.com       (captcha – manual entry)"
+msgstr ""
+
+#: plugin.py:2508
+msgid "Readers & Free CCcam"
+msgstr ""
+
+#: plugin.py:2533
+msgid ""
+"Could not detect oscam or ncam config directory.\n"
+"\n"
+"Make sure oscam/ncam is running (version file in /var/volatile/tmp/.oscam/ or .ncam/)."
+msgstr ""
+
+#: plugin.py:2546
+msgid "Add free CCcam to which softcam?"
+msgstr ""
+
+#: plugin.py:2601
+msgid ""
+"Failed to fetch free CCcam:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2606
+msgid "No data returned from provider."
+msgstr ""
+
+#: plugin.py:2612
+msgid "unknown"
+msgstr ""
+
+#: plugin.py:2617
+msgid "Server did not return a C-line or an OSCam block"
+msgstr ""
+
+#: plugin.py:2621
+msgid ""
+"Failed to process line:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2632
+msgid ""
+"Failed to write %s:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2641
+msgid ""
+"Updated:  %s\n"
+msgstr ""
+
+#: plugin.py:2659
+msgid "No active TV channel detected."
+msgstr ""
+
+#: plugin.py:2670
+msgid ""
+"Current channel is not BISS encrypted.\n"
+"\n"
+"Channel: %s\n"
+"Detected CAIDs: %s\n"
+"(BISS requires CAID 2600)"
+msgstr ""
+
+#: plugin.py:2691
+msgid ""
+"Failed to save BISS key:\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2703
+msgid ""
+"BISS key saved!\n"
+"\n"
+"Channel: %s (%s)\n"
+"Key:     %s\n"
+"Entry:   %s\n"
+"\n"
+"%s"
+msgstr ""
+
+#: plugin.py:2741
+msgid "Applying BISS Key"
+msgstr ""
+
+#: plugin.py:2742
+msgid "Saving BISS key to SoftCam.Key and restarting Emu..."
+msgstr ""
+
+#: plugin.py:2789
+msgid "Install/Update emulator components + add readers"
+msgstr ""
+
+#: plugin.py:2800
+msgid "Add BISS Key (EmuInstaller)"
+msgstr ""
+
+#: plugin.py:2801
+msgid "Add BISS key for current channel and restart Emu"
+msgstr ""
+
+#: plugin.py:2811
+msgid "Start, stop, restart SoftCams (EmuInstaller)"
+msgstr ""
+
+#: plugin.py:2820
+msgid "Restart softcam"
+msgstr ""
+
+#: plugin.py:2821
+msgid "Restart active softcam (EmuInstaller)"
+msgstr ""

@@ -1,0 +1,1337 @@
+# Czech translation for EmuInstaller
+msgid ""
+msgstr ""
+"Project-Id-Version: EmuInstaller 1.6\n"
+"POT-Creation-Date: 2026-12-14 18:35+0200\n"
+"PO-Revision-Date: 2026-12-14 18:35+0200\n"
+"Last-Translator: EmuInstaller Team\n"
+"Language-Team: Czech\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+#: theme.py:24
+msgid "Cyber Cyan"
+msgstr "Kyber azurová"
+
+#: theme.py:25
+msgid "Royal Gold"
+msgstr "Královská zlatá"
+
+#: theme.py:26
+msgid "Emerald Green"
+msgstr "Smaragdově zelená"
+
+#: theme.py:27
+msgid "Neon Purple"
+msgstr "Neonově fialová"
+
+#: theme.py:28
+msgid "Crimson Red"
+msgstr "Karmínově červená"
+
+#: updater.py:149
+msgid "Invalid update response from server."
+msgstr "Neplatná odpověď aktualizačního serveru."
+
+#: updater.py:171
+msgid "%s is up to date."
+msgstr "%s je aktuální."
+
+#: updater.py:181
+msgid ""
+"New update available for %s!\n"
+"\n"
+"• Current Version: %s\n"
+"• Latest Version:  v%s\n"
+"\n"
+msgstr ""
+"Je dostupná nová aktualizace pro %s!\n"
+"\n"
+"• Současná verze: %s\n"
+"• Nejnovější verze: v%s\n"
+"\n"
+
+#: updater.py:187 updater.py:284
+msgid ""
+"What's New:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Novinky:\n"
+"%s\n"
+"\n"
+
+#: updater.py:188 updater.py:285
+msgid "Do you want to install this update now?"
+msgstr "Chcete tuto aktualizaci nyní nainstalovat?"
+
+#: updater.py:200
+msgid ""
+"%s is up to date.\n"
+"\n"
+"Current Version: %s\n"
+"Latest Version:  %s"
+msgstr ""
+"%s je aktuální.\n"
+"\n"
+"Současná verze:  %s\n"
+"Nejnovější verze: %s"
+
+#: updater.py:215
+msgid ""
+"Update check failed:\n"
+"%s"
+msgstr ""
+"Kontrola aktualizací selhala:\n"
+"%s"
+
+#: updater.py:236
+msgid "Updating %s"
+msgstr "Aktualizace %s"
+
+#: updater.py:251
+msgid ""
+"%s updated successfully!\n"
+"Please restart Enigma2 (GUI)."
+msgstr ""
+"%s úspěšně aktualizován!\n"
+"Restartujte prosím Enigma2 (GUI)."
+
+#: updater.py:257
+msgid "Update installation failed. Please check your internet connection."
+msgstr "Instalace aktualizace selhala. Zkontrolujte připojení k internetu."
+
+#: updater.py:269
+msgid ""
+"%s update finished!\n"
+"Please restart Enigma2 (GUI) to apply changes."
+msgstr ""
+"Aktualizace %s dokončena!\n"
+"Restartujte Enigma2 (GUI) pro použití změn."
+
+#: updater.py:280
+msgid ""
+"Update Available: v%s (Current: %s)\n"
+"\n"
+msgstr ""
+"Dostupná aktualizace: v%s (Současná: %s)\n"
+"\n"
+
+#: updater.py:294
+msgid ""
+"%s (v%s)\n"
+"\n"
+"Status: Up to date\n"
+"GitHub: %s"
+msgstr ""
+"%s (v%s)\n"
+"\n"
+"Stav: Aktuální\n"
+"GitHub: %s"
+
+#: emu_manager.py:399
+msgid "No SoftCam selected."
+msgstr "Není vybrán žádný SoftCam."
+
+#: emu_manager.py:403
+msgid ""
+"SoftCam binary not found:\n"
+"%s"
+msgstr ""
+"Binární soubor SoftCam nenalezen:\n"
+"%s"
+
+#: emu_manager.py:848
+msgid ""
+"Emu Manager is currently disabled.\n"
+"Enable it in EmuInstaller -> OK -> Setup."
+msgstr ""
+"Správce Emu je vypnutý.\n"
+"Povolte jej v EmuInstaller -> OK -> Nastav."
+
+#: emu_manager.py:857
+msgid "No active SoftCam selected in Emu Manager."
+msgstr "Ve Správci Emu není vybrán aktivní SoftCam."
+
+#: emu_manager.py:867
+msgid "Restarted %s"
+msgstr "%s restartován"
+
+#: emu_manager.py:874
+msgid ""
+"Failed to restart %s:\n"
+"%s"
+msgstr ""
+"Restart %s selhal:\n"
+"%s"
+
+#: emu_manager.py:1011 plugin.py:2810
+msgid "Emu Manager"
+msgstr "Správce Emu"
+
+#: emu_manager.py:1019
+msgid "Stop"
+msgstr "Stop"
+
+#: emu_manager.py:1020
+msgid "Start"
+msgstr "Start"
+
+#: emu_manager.py:1021
+msgid "Restart"
+msgstr "Restart"
+
+#: emu_manager.py:1022
+msgid "Setup"
+msgstr "Nastav."
+
+#: emu_manager.py:1099
+msgid "Active (Running)"
+msgstr "Aktivní (Běží)"
+
+#: emu_manager.py:1101
+msgid "Selected (Stopped)"
+msgstr "Vybráno (Zastaveno)"
+
+#: emu_manager.py:1103
+msgid "Inactive"
+msgstr "Neaktivní"
+
+#: emu_manager.py:1106
+msgid "(No binaries in %s)"
+msgstr "(Žádné soubory v %s)"
+
+#: emu_manager.py:1108
+msgid "Press GREEN in main menu to install"
+msgstr "Stiskněte ZELENÉ v hlavním menu pro instalaci"
+
+#: emu_manager.py:1116
+msgid "Manager: ENABLED"
+msgstr "Správce: ZAPNUT"
+
+#: emu_manager.py:1120
+msgid "Manager: DISABLED"
+msgstr "Správce: VYPNUT"
+
+#: emu_manager.py:1130
+msgid "Self-managed (All images)"
+msgstr "Vlastní správa (Všechny image)"
+
+#: emu_manager.py:1130
+msgid "Disabled (Image mode)"
+msgstr "Vypnuto (Režim image)"
+
+#: emu_manager.py:1131 plugin.py:2667
+msgid "None"
+msgstr "Žádný"
+
+#: emu_manager.py:1133
+msgid "Mode:     %s"
+msgstr "Režim:    %s"
+
+#: emu_manager.py:1134
+msgid "Bin Dir:  %s"
+msgstr "Slož. Bin:%s"
+
+#: emu_manager.py:1135
+msgid "Cfg Dir:  %s"
+msgstr "Slož. Cfg:%s"
+
+#: emu_manager.py:1136
+msgid "Selected: %s"
+msgstr "Vybráno:  %s"
+
+#: emu_manager.py:1137
+msgid "Running:  %s"
+msgstr "Běží:     %s"
+
+#: emu_manager.py:1139
+msgid "ECM Info:"
+msgstr "ECM Info:"
+
+#: emu_manager.py:1140
+msgid "(No active ECM info)"
+msgstr "(Žádné aktivní ECM info)"
+
+#: emu_manager.py:1196
+msgid ""
+"Emu Manager error:\n"
+"%s"
+msgstr ""
+"Chyba Správce Emu:\n"
+"%s"
+
+#: emu_manager.py:1215
+msgid ""
+"Emu Manager is disabled.\n"
+"\n"
+"Enable self-managed Emu Manager and start %s?"
+msgstr ""
+"Správce Emu je vypnutý.\n"
+"\n"
+"Zapnout vlastní Správce Emu a spustit %s?"
+
+#: emu_manager.py:1232
+msgid "Restarting %s..."
+msgstr "Restartuji %s..."
+
+#: emu_manager.py:1232
+msgid "Starting %s..."
+msgstr "Spouštím %s..."
+
+#: emu_manager.py:1233
+msgid "Restarted %s successfully."
+msgstr "%s úspěšně restartován."
+
+#: emu_manager.py:1233
+msgid "Started %s successfully."
+msgstr "%s úspěšně spuštěn."
+
+#: emu_manager.py:1245
+msgid ""
+"No SoftCam binary available in %s.\n"
+"Install binaries first (GREEN in main menu)."
+msgstr ""
+"V %s není žádný soubor SoftCam.\n"
+"Nejprve nainstalujte binární soubory (ZELENÉ v hlavním menu)."
+
+#: emu_manager.py:1263
+msgid "No SoftCam selected or running."
+msgstr "Není vybrán ani spuštěn žádný SoftCam."
+
+#: emu_manager.py:1286
+msgid "No running SoftCam to stop."
+msgstr "Neběží žádný SoftCam k zastavení."
+
+#: emu_manager.py:1299
+msgid "Stopped %s."
+msgstr "%s zastaven."
+
+#: emu_manager.py:1301
+msgid "Stopping %s..."
+msgstr "Zastavuji %s..."
+
+#: emu_manager.py:1394
+msgid "Plugin Settings"
+msgstr "Nastavení pluginu"
+
+#: emu_manager.py:1399 biss_manager.py:1063 biss_manager.py:1071 plugin.py:1184 plugin.py:1480 plugin.py:1786
+msgid "Cancel"
+msgstr "Zrušit"
+
+#: emu_manager.py:1400 plugin.py:1787
+msgid "Save"
+msgstr "Uložit"
+
+#: emu_manager.py:1415
+msgid "Skin color style"
+msgstr "Barevný styl vzhledu"
+
+#: emu_manager.py:1416
+msgid "Auto restart Emu after update"
+msgstr "Auto-restart Emu po aktualizaci"
+
+#: emu_manager.py:1417
+msgid "Enable Emu Manager (self-managed)"
+msgstr "Povolit Správce Emu (vlastní správa)"
+
+#: emu_manager.py:1418
+msgid "SoftCam binaries directory"
+msgstr "Adresář binárních souborů SoftCam"
+
+#: emu_manager.py:1419
+msgid "SoftCam config directory"
+msgstr "Adresář konfigurace SoftCam"
+
+#: emu_manager.py:1420
+msgid "Show 'Restart softcam' in extensions"
+msgstr "Zobrazit 'Restart softcam' v rozšířeních"
+
+#: emu_manager.py:1462
+msgid ""
+"Failed to create directory:\n"
+"%s"
+msgstr ""
+"Nepodařilo se vytvořit adresář:\n"
+"%s"
+
+#: biss_manager.py:148
+msgid "Invalid BISS key length (%d). Enter 16 hex digits (or 12 without checksums)."
+msgstr "Neplatná délka BISS klíče (%d). Zadejte 16 hex znaků (nebo 12 bez kontrolního součtu)."
+
+#: biss_manager.py:216 biss_manager.py:1011
+msgid "Unknown Channel"
+msgstr "Neznámý kanál"
+
+#: biss_manager.py:504
+msgid "< Back"
+msgstr "< Zpět"
+
+#: biss_manager.py:505
+msgid "CLR"
+msgstr "SMAZ"
+
+#: biss_manager.py:506
+msgid "HIST"
+msgstr "HIST"
+
+#: biss_manager.py:507
+msgid "OK"
+msgstr "OK"
+
+#: biss_manager.py:918
+msgid "Add BISS Key"
+msgstr "Přidat BISS klíč"
+
+#: biss_manager.py:1016
+msgid "Channel: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+msgstr "Kanál: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+
+#: biss_manager.py:1064
+msgid "Restore"
+msgstr "Obnovit"
+
+#: biss_manager.py:1065
+msgid "Delete"
+msgstr "Smazat"
+
+#: biss_manager.py:1066
+msgid "Keys"
+msgstr "Klávesy"
+
+#: biss_manager.py:1067
+msgid "UP/DOWN: Select Key  |  OK/GREEN: Restore  |  YELLOW: Delete  |  LEFT: Keys"
+msgstr "NAHORU/DOLŮ: Výběr | OK/ZELENÉ: Obnovit | ŽLUTÉ: Smazat | VLEVO: Klávesy"
+
+#: biss_manager.py:1072
+msgid "OK / Save"
+msgstr "OK / Uložit"
+
+#: biss_manager.py:1073
+msgid "Clear"
+msgstr "Smazat"
+
+#: biss_manager.py:1074
+msgid "Saved Keys"
+msgstr "Uložené"
+
+#: biss_manager.py:1076
+msgid "Arrows: Navigate  |  RIGHT: Saved Keys  |  0-9: Digit  |  OK: Press Key"
+msgstr "Šipky: Pohyb | VPRAVO: Uložené | 0-9: Číslice | OK: Zadat"
+
+#: biss_manager.py:1080
+msgid "Arrows: Navigate  |  0-9: Quick Digit  |  OK: Press Key  |  GREEN: Save"
+msgstr "Šipky: Pohyb | 0-9: Číslice | OK: Zadat | ZELENÉ: Uložit"
+
+#: biss_manager.py:1085
+msgid "%d / 16 hex"
+msgstr "%d / 16 hex"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (0/10)"
+msgstr "Uložené (0/10)"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (%d/10)"
+msgstr "Uložené (%d/10)"
+
+#: biss_manager.py:1149
+msgid ""
+"No saved BISS keys yet.\n"
+"Save a key to store it here."
+msgstr ""
+"Zatím žádné klíče BISS.\n"
+"Uložte klíč pro zobrazení."
+
+#: biss_manager.py:1164
+msgid "OK: Restore  |  YELLOW: Delete"
+msgstr "OK: Obnovit  |  ŽLUTÉ: Smazat"
+
+#: biss_manager.py:1326
+msgid "No saved BISS keys yet."
+msgstr "Zatím nejsou uloženy žádné BISS klíče."
+
+#: plugin.py:138
+msgid ""
+"%s v%s\n"
+"Created by MNASR\n"
+"Supported images: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK button: Emu Manager (Start/Stop/Restart/Setup)\n"
+"Yellow button: Update binary / config / SoftCam.Key / CSS / plugin\n"
+"Blue button: Plugin Settings (Skin, Auto-restart, Emu Mgr)\n"
+"Menu button: Add reader (manual) or fetch free CCcam:\n"
+"  - CCCamIPTV.tv       (returns OSCam reader)\n"
+"  - cccam.net          (returns C-line, converted)\n"
+"  - cccampri.me        (returns C-line, converted)\n"
+"  - cccamsate.com      (returns C-line, converted)\n"
+"  - cccam-premium.pro  (returns C-line, converted)\n"
+"  - testcline.com      (captcha – manual entry)"
+msgstr ""
+"%s v%s\n"
+"Autor: MNASR\n"
+"Podporované image: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"Tlačítko OK: Správce Emu (Start/Stop/Restart/Nastav.)\n"
+"Žluté tlačítko: Aktualizovat binárku / config / SoftCam.Key / CSS / plugin\n"
+"Modré tlačítko: Nastavení pluginu (Vzhled, Auto-restart, Správce Emu)\n"
+"Tlačítko Menu: Přidat čtečku (ručně) nebo CCcam zdarma:\n"
+"  - CCCamIPTV.tv       (vrací OSCam reader)\n"
+"  - cccam.net          (vrací C-line, převedeno)\n"
+"  - cccampri.me        (vrací C-line, převedeno)\n"
+"  - cccamsate.com      (vrací C-line, převedeno)\n"
+"  - cccam-premium.pro  (vrací C-line, převedeno)\n"
+"  - testcline.com      (captcha – ruční zadání)"
+
+#: plugin.py:381
+msgid "opkg not found. Cannot install from feed."
+msgstr "opkg nenalezen. Nelze instalovat z feedu."
+
+#: plugin.py:385
+msgid "Updating package list..."
+msgstr "Aktualizace seznamu balíčků..."
+
+#: plugin.py:389
+msgid "opkg update failed. Continuing anyway..."
+msgstr "opkg update selhal. Pokračuji přesto..."
+
+#: plugin.py:391
+msgid "Installing softcam-support and libdvbcsa..."
+msgstr "Instalace softcam-support a libdvbcsa..."
+
+#: plugin.py:396
+msgid "softcam-support and libdvbcsa installed successfully."
+msgstr "softcam-support a libdvbcsa úspěšně nainstalovány."
+
+#: plugin.py:399
+msgid ""
+"softcam-support or libdvbcsa not found in feed.\n"
+"Continuing..."
+msgstr ""
+"softcam-support nebo libdvbcsa nenalezen v feedu.\n"
+"Pokračuji..."
+
+#: plugin.py:402
+msgid "Error installing from feed: %s"
+msgstr "Chyba instalace z feedu: %s"
+
+#: plugin.py:541
+msgid "No binary selected."
+msgstr "Není vybrána žádná binárka."
+
+#: plugin.py:554
+msgid "Downloaded %s is empty."
+msgstr "Stažený soubor %s je prázdný."
+
+#: plugin.py:558
+msgid "Downloaded %s is not a valid ELF binary."
+msgstr "Stažený soubor %s není platná ELF binárka."
+
+#: plugin.py:604
+msgid "Downloaded SoftCam.Key is empty."
+msgstr "Stažený SoftCam.Key je prázdný."
+
+#: plugin.py:608
+msgid "Invalid SoftCam.Key response from server."
+msgstr "Neplatná odpověď SoftCam.Key ze serveru."
+
+#: plugin.py:761
+msgid "Downloaded CSS file is empty."
+msgstr "Stažený CSS soubor je prázdný."
+
+#: plugin.py:765
+msgid "Invalid CSS response from server."
+msgstr "Neplatná CSS odpověď ze serveru."
+
+#: plugin.py:1181
+msgid "Select Option"
+msgstr "Vyberte možnost"
+
+#: plugin.py:1185
+msgid "Select"
+msgstr "Vybrat"
+
+#: plugin.py:1275
+msgid "Free CCcam — %s"
+msgstr "CCcam zdarma — %s"
+
+#: plugin.py:1276
+msgid "Fetching free CCcam line…"
+msgstr "Získávání bezplatné linky CCcam…"
+
+#: plugin.py:1277
+msgid "Provider: %s"
+msgstr "Poskytovatel: %s"
+
+#: plugin.py:1468
+msgid "Free CCcam (TestCline)"
+msgstr "CCcam zdarma (TestCline)"
+
+#: plugin.py:1477
+msgid "Loading captcha, please wait..."
+msgstr "Načítání captcha, čekejte prosím..."
+
+#: plugin.py:1481
+msgid "Submit"
+msgstr "Odeslat"
+
+#: plugin.py:1484
+msgid "Captcha Answer"
+msgstr "Kód Captcha"
+
+#: plugin.py:1534
+msgid "Captcha loaded (image preview unavailable)"
+msgstr "Captcha načtena (náhled nedostupný)"
+
+#: plugin.py:1535 plugin.py:1539
+msgid "Open %s on a PC to see the image"
+msgstr "Otevřete %s na PC pro zobrazení obrázku"
+
+#: plugin.py:1538
+msgid "Captcha loaded (preview error: %s)"
+msgstr "Captcha načtena (chyba náhledu: %s)"
+
+#: plugin.py:1542
+msgid "Captcha loaded – enter the number"
+msgstr "Captcha načtena – zadejte číslo"
+
+#: plugin.py:1543
+msgid "Enter the number you see in the image above"
+msgstr "Zadejte číslo z obrázku výše"
+
+#: plugin.py:1546
+msgid "Failed to load captcha"
+msgstr "Nepodařilo se načíst captcha"
+
+#: plugin.py:1550
+msgid ""
+"Failed to load captcha:\n"
+"%s"
+msgstr ""
+"Nepodařilo se načíst captcha:\n"
+"%s"
+
+#: plugin.py:1561
+msgid "Captcha is still loading – please wait."
+msgstr "Captcha se stále načítá – čekejte."
+
+#: plugin.py:1569
+msgid "Please enter the captcha answer."
+msgstr "Zadejte prosím odpověď captcha."
+
+#: plugin.py:1574
+msgid "Submitting captcha, please wait..."
+msgstr "Odesílání captcha, čekejte..."
+
+#: plugin.py:1629 plugin.py:2637
+msgid ""
+"Free CCcam added!\n"
+"\n"
+msgstr ""
+"CCcam zdarma přidán!\n"
+"\n"
+
+#: plugin.py:1630 plugin.py:2638
+msgid ""
+"Provider: %s\n"
+msgstr ""
+"Poskytovatel: %s\n"
+
+#: plugin.py:1631 plugin.py:2639
+msgid ""
+"File:     %s\n"
+msgstr ""
+"Soubor:       %s\n"
+
+#: plugin.py:1632 plugin.py:2640
+msgid ""
+"Label:    %s\n"
+msgstr ""
+"Štítek:       %s\n"
+
+#: plugin.py:1633 plugin.py:2643
+msgid ""
+"\n"
+"C-Line:\n"
+"%s\n"
+msgstr ""
+"\n"
+"C-linka:\n"
+"%s\n"
+
+#: plugin.py:1634 plugin.py:2644
+msgid ""
+"\n"
+"Restart oscam/ncam to apply."
+msgstr ""
+"\n"
+"Restartujte oscam/ncam pro použití."
+
+#: plugin.py:1652
+msgid ""
+"Failed to write reader:\n"
+"%s"
+msgstr ""
+"Nepodařilo se zapsat čtečku:\n"
+"%s"
+
+#: plugin.py:1661
+msgid "(no hints)"
+msgstr "(žádné nápovědy)"
+
+#: plugin.py:1666
+msgid ""
+"Failed to get C-line.\n"
+"\n"
+"Hints: %s\n"
+"\n"
+"Possible reasons:\n"
+"- Wrong captcha answer\n"
+"- Already got a line in last 24h\n"
+"- Captcha expired\n"
+"\n"
+"Try again later or use another provider."
+msgstr ""
+"Nepodařilo se získat C-linku.\n"
+"\n"
+"Nápovědy: %s\n"
+"\n"
+"Možné důvody:\n"
+"- Špatná odpověď captcha\n"
+"- Linka již získána za posledních 24h\n"
+"- Captcha vypršela\n"
+"\n"
+"Zkuste to později nebo použijte jiného poskytovatele."
+
+#: plugin.py:1682
+msgid ""
+"Submit failed:\n"
+"%s"
+msgstr ""
+"Odeslání selhalo:\n"
+"%s"
+
+#: plugin.py:1760
+msgid "Add Reader (%s)"
+msgstr "Přidat čtečku (%s)"
+
+#: plugin.py:1778
+msgid "Label"
+msgstr "Štítek"
+
+#: plugin.py:1779
+msgid "Host"
+msgstr "Hostitel"
+
+#: plugin.py:1780
+msgid "Port"
+msgstr "Port"
+
+#: plugin.py:1781
+msgid "Username"
+msgstr "Uživatel"
+
+#: plugin.py:1782
+msgid "Password"
+msgstr "Heslo"
+
+#: plugin.py:1805
+msgid "All fields are required!"
+msgstr "Všechna pole jsou povinná!"
+
+#: plugin.py:1816
+msgid "Reader added successfully!"
+msgstr "Čtečka úspěšně přidána!"
+
+#: plugin.py:1820
+msgid ""
+"Failed to write file:\n"
+"%s"
+msgstr ""
+"Nepodařilo se zapsat soubor:\n"
+"%s"
+
+#: plugin.py:1985 plugin.py:2023
+msgid "Checking..."
+msgstr "Kontrola..."
+
+#: plugin.py:1989
+msgid "Exit"
+msgstr "Konec"
+
+#: plugin.py:1990
+msgid "INSTALL EMU"
+msgstr "INST. EMU"
+
+#: plugin.py:1991
+msgid "UPDATE"
+msgstr "AKTUALIZ."
+
+#: plugin.py:1992
+msgid "SETTINGS"
+msgstr "NASTAV."
+
+#: plugin.py:1993
+msgid "READERS"
+msgstr "ČTEČKY"
+
+#: plugin.py:1994
+msgid "INFO"
+msgstr "INFO"
+
+#: plugin.py:2053
+msgid "Connected"
+msgstr "Připojeno"
+
+#: plugin.py:2055
+msgid "Disconnected"
+msgstr "Odpojeno"
+
+#: plugin.py:2103
+msgid "Unknown"
+msgstr "Neznámý"
+
+#: plugin.py:2105
+msgid "ON (%s)"
+msgstr "ZAP (%s)"
+
+#: plugin.py:2107
+msgid "OFF (Image mode)"
+msgstr "VYP (Režim image)"
+
+#: plugin.py:2110
+msgid ""
+"Image: %s | Skin: %s\n"
+"Emu Mgr: %s\n"
+"\n"
+"OK     - Emu Manager (Start/Stop/Setup)\n"
+"\n"
+"GREEN  - Install emulator components\n"
+"\n"
+"YELLOW - Update binary, config, key,\n"
+"         CSS, or plugin\n"
+"\n"
+"BLUE   - Plugin Settings (Skin,\n"
+"         Auto-restart, Emu Manager)\n"
+"\n"
+"MENU   - Add reader (manual) or\n"
+"         fetch a free CCcam line"
+msgstr ""
+"Image: %s | Vzhled: %s\n"
+"Správce Emu: %s\n"
+"\n"
+"OK     - Správce Emu (Start/Stop/Nastav.)\n"
+"\n"
+"ZELENÉ - Nainstalovat součásti emulátoru\n"
+"\n"
+"ŽLUTÉ  - Aktualizovat binárku, config, key,\n"
+"         CSS nebo plugin\n"
+"\n"
+"MODRÉ  - Nastavení pluginu (Vzhled,\n"
+"         Auto-restart, Správce Emu)\n"
+"\n"
+"MENU   - Přidat čtečku (ručně) nebo\n"
+"         získat C-linku zdarma"
+
+#: plugin.py:2123
+msgid "0      - Add BISS Key (%s)"
+msgstr "0      - BISS klíč (%s)"
+
+#: plugin.py:2125
+msgid "0      - Add BISS Key (BISS channel)"
+msgstr "0      - BISS klíč (BISS kanál)"
+
+#: plugin.py:2128
+msgid ""
+"Free CCcam providers:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    returns OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    returns C-line\n"
+"\n"
+"• cccampri.me\n"
+"    returns C-line\n"
+"\n"
+"• cccamsate.com\n"
+"    returns C-line\n"
+"\n"
+"• cccam-premium.pro\n"
+"    returns C-line\n"
+"\n"
+"• testcline.com\n"
+"    captcha (manual entry)"
+msgstr ""
+"Poskytovatelé CCcam zdarma:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    vrací OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    vrací C-linku\n"
+"\n"
+"• cccampri.me\n"
+"    vrací C-linku\n"
+"\n"
+"• cccamsate.com\n"
+"    vrací C-linku\n"
+"\n"
+"• cccam-premium.pro\n"
+"    vrací C-linku\n"
+"\n"
+"• testcline.com\n"
+"    captcha (ruční zadání)"
+
+#: plugin.py:2152
+msgid "Installing Emulators (Emu Manager)"
+msgstr "Instalace emulátorů (Správce Emu)"
+
+#: plugin.py:2153
+msgid ""
+"Downloading emubin.tar.gz -> %s\n"
+"Downloading emuconfig.tar.gz -> %s..."
+msgstr ""
+"Stahování emubin.tar.gz -> %s\n"
+"Stahování emuconfig.tar.gz -> %s..."
+
+#: plugin.py:2160 plugin.py:2240
+msgid "Image not recognized. Cannot proceed."
+msgstr "Image nebyl rozpoznán. Nelze pokračovat."
+
+#: plugin.py:2172
+msgid "Downloading script package..."
+msgstr "Stahování balíčku skriptů..."
+
+#: plugin.py:2175
+msgid "Downloading binary package..."
+msgstr "Stahování balíčku binárek..."
+
+#: plugin.py:2178
+msgid "Downloading config package..."
+msgstr "Stahování balíčku konfigurace..."
+
+#: plugin.py:2182
+msgid ""
+"Download failed:\n"
+"%s"
+msgstr ""
+"Stahování selhalo:\n"
+"%s"
+
+#: plugin.py:2191
+msgid ""
+"Extraction failed:\n"
+"%s"
+msgstr ""
+"Rozbalení selhalo:\n"
+"%s"
+
+#: plugin.py:2201
+msgid "Installation completed successfully!"
+msgstr "Instalace úspěšně dokončena!"
+
+#: plugin.py:2207
+msgid "Update Binary Files (oscam/ncam)"
+msgstr "Aktualizovat binárky (oscam/ncam)"
+
+#: plugin.py:2208
+msgid "Update Config Files"
+msgstr "Aktualizovat konfigurační soubory"
+
+#: plugin.py:2209
+msgid "Update SoftCam.Key"
+msgstr "Aktualizovat SoftCam.Key"
+
+#: plugin.py:2210
+msgid "Download OSCam WebIF CSS Style"
+msgstr "Stáhnout CSS styl OSCam WebIF"
+
+#: plugin.py:2211
+msgid "Update Plugin (online)"
+msgstr "Aktualizovat plugin (online)"
+
+#: plugin.py:2215
+msgid "Select what to update"
+msgstr "Vyberte, co aktualizovat"
+
+#: plugin.py:2249
+msgid "Both (oscam-icam & ncam-icam)"
+msgstr "Oba (oscam-icam a ncam-icam)"
+
+#: plugin.py:2253
+msgid "Select binary to update (%s)"
+msgstr "Vyberte binárku k aktualizaci (%s)"
+
+#: plugin.py:2269
+msgid "Updating Config Files"
+msgstr "Aktualizace konfigurace"
+
+#: plugin.py:2270
+msgid "Downloading emuconfig.tar.gz to %s..."
+msgstr "Stahování emuconfig.tar.gz do %s..."
+
+#: plugin.py:2282
+msgid "Updating SoftCam.Key"
+msgstr "Aktualizace SoftCam.Key"
+
+#: plugin.py:2283
+msgid "Downloading SoftCam.Key..."
+msgstr "Stahování SoftCam.Key..."
+
+#: plugin.py:2290
+msgid "OSCam WebIF CSS Styles"
+msgstr "Styly CSS OSCam WebIF"
+
+#: plugin.py:2291
+msgid "Fetching available OSCam WebIF CSS styles..."
+msgstr "Načítání dostupných CSS stylů OSCam WebIF..."
+
+#: plugin.py:2311
+msgid "Updating Binary Files"
+msgstr "Aktualizace binárních souborů"
+
+#: plugin.py:2312
+msgid "Downloading %s to %s..."
+msgstr "Stahování %s do %s..."
+
+#: plugin.py:2323
+msgid ""
+"Failed to load CSS styles:\n"
+"%s"
+msgstr ""
+"Nepodařilo se načíst styly CSS:\n"
+"%s"
+
+#: plugin.py:2331
+msgid "No CSS styles found."
+msgstr "Nebyly nalezeny žádné styly CSS."
+
+#: plugin.py:2338
+msgid "Select OSCam WebIF CSS Style"
+msgstr "Vyberte CSS styl OSCam WebIF"
+
+#: plugin.py:2348
+msgid "All OSCam config folders (%d)"
+msgstr "Všechny konfigurační složky OSCam (%d)"
+
+#: plugin.py:2353
+msgid "Download CSS to which OSCam folder?"
+msgstr "Do které složky OSCam stáhnout CSS?"
+
+#: plugin.py:2369
+msgid "Downloading OSCam WebIF CSS"
+msgstr "Stahování CSS OSCam WebIF"
+
+#: plugin.py:2370
+msgid "Downloading %s..."
+msgstr "Stahování %s..."
+
+#: plugin.py:2381
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr ""
+"Aktualizace selhala:\n"
+"%s"
+
+#: plugin.py:2390 plugin.py:2700
+msgid "Auto-restarted: %s"
+msgstr "Auto-restart: %s"
+
+#: plugin.py:2393
+msgid "Restart OSCam to apply."
+msgstr "Restartujte OSCam pro použití."
+
+#: plugin.py:2394 plugin.py:2702
+msgid "Restart your softcam to apply."
+msgstr "Restartujte svůj softcam pro použití."
+
+#: plugin.py:2403
+msgid "%s (%d bytes)"
+msgstr "%s (%d bajtů)"
+
+#: plugin.py:2407 plugin.py:2457
+msgid "(none)"
+msgstr "(žádné)"
+
+#: plugin.py:2408
+msgid ""
+"Binary files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files:  %s\n"
+"\n"
+"%s"
+msgstr ""
+"Binární soubory úspěšně aktualizovány!\n"
+"\n"
+"Cíl:     %s\n"
+"Soubory: %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2417
+msgid ""
+"Config files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files updated: %d\n"
+"\n"
+"%s"
+msgstr ""
+"Konfigurační soubory úspěšně aktualizovány!\n"
+"\n"
+"Cíl:                   %s\n"
+"Aktualizováno souborů: %d\n"
+"\n"
+"%s"
+
+#: plugin.py:2427
+msgid ""
+"SoftCam.Key updated successfully! (%d bytes)\n"
+"\n"
+"Updated paths:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"SoftCam.Key úspěšně aktualizován! (%d bajtů)\n"
+"\n"
+"Aktualizované cesty:\n"
+"%s\n"
+"\n"
+"%s"
+
+#: plugin.py:2438
+msgid ""
+"OSCam WebIF CSS downloaded successfully!\n"
+"\n"
+"Style: %s (%d bytes)\n"
+"Saved to:\n"
+"%s"
+msgstr ""
+"CSS OSCam WebIF úspěšně stažen!\n"
+"\n"
+"Styl: %s (%d bajtů)\n"
+"Uloženo do:\n"
+"%s"
+
+#: plugin.py:2445
+msgid ""
+"\n"
+"\n"
+"Updated httpcss in:\n"
+"%s"
+msgstr ""
+"\n"
+"\n"
+"httpcss aktualizován v:\n"
+"%s"
+
+#: plugin.py:2452
+msgid ""
+"Emulator components installed (Emu Manager mode)!\n"
+"\n"
+"Binaries (%s):\n"
+"  %s\n"
+"\n"
+"Config (%s):\n"
+"  %d files\n"
+"\n"
+"Press OK in EmuInstaller to start your SoftCam."
+msgstr ""
+"Součásti emulátoru nainstalovány (režim Správce Emu)!\n"
+"\n"
+"Binárky (%s):\n"
+"  %s\n"
+"\n"
+"Konfigurace (%s):\n"
+"  %d souborů\n"
+"\n"
+"Stiskněte OK v EmuInstaller pro spuštění SoftCam."
+
+#: plugin.py:2459
+msgid "Update completed successfully!"
+msgstr "Aktualizace úspěšně dokončena!"
+
+#: plugin.py:2468
+msgid "Select softcam"
+msgstr "Vyberte softcam"
+
+#: plugin.py:2474
+msgid "NewCamd (mgcamd)"
+msgstr "NewCamd (mgcamd)"
+
+#: plugin.py:2477
+msgid "Select reader type"
+msgstr "Vyberte typ čtečky"
+
+#: plugin.py:2492
+msgid "Add BISS Key        (current BISS channel)"
+msgstr "Přidat BISS klíč    (aktuální BISS kanál)"
+
+#: plugin.py:2494
+msgid "Add Reader          (manual CCcam / NewCamd)"
+msgstr "Přidat čtečku       (ruční CCcam / NewCamd)"
+
+#: plugin.py:2495
+msgid "CCCamIPTV.tv        (returns OSCam reader)"
+msgstr "CCCamIPTV.tv        (vrací OSCam reader)"
+
+#: plugin.py:2496
+msgid "cccam.net           (returns C-line, converted)"
+msgstr "cccam.net           (vrací C-linku, převedeno)"
+
+#: plugin.py:2497
+msgid "cccampri.me         (returns C-line, converted)"
+msgstr "cccampri.me         (vrací C-linku, převedeno)"
+
+#: plugin.py:2498
+msgid "cccamsate.com       (returns C-line, converted)"
+msgstr "cccamsate.com       (vrací C-linku, převedeno)"
+
+#: plugin.py:2499
+msgid "cccam-premium.pro   (returns C-line, converted)"
+msgstr "cccam-premium.pro   (vrací C-linku, převedeno)"
+
+#: plugin.py:2500
+msgid "testcline.com       (captcha – manual entry)"
+msgstr "testcline.com       (captcha – ruční zadání)"
+
+#: plugin.py:2508
+msgid "Readers & Free CCcam"
+msgstr "Čtečky a CCcam zdarma"
+
+#: plugin.py:2533
+msgid ""
+"Could not detect oscam or ncam config directory.\n"
+"\n"
+"Make sure oscam/ncam is running (version file in /var/volatile/tmp/.oscam/ or .ncam/)."
+msgstr ""
+"Nelze najít složku konfigurace oscam nebo ncam.\n"
+"\n"
+"Ujistěte se, že oscam/ncam běží (soubor verze v /var/volatile/tmp/.oscam/ nebo .ncam/)."
+
+#: plugin.py:2546
+msgid "Add free CCcam to which softcam?"
+msgstr "Do kterého softcam přidat CCcam zdarma?"
+
+#: plugin.py:2601
+msgid ""
+"Failed to fetch free CCcam:\n"
+"%s"
+msgstr ""
+"Nepodařilo se získat CCcam zdarma:\n"
+"%s"
+
+#: plugin.py:2606
+msgid "No data returned from provider."
+msgstr "Poskytovatel nevrátil žádná data."
+
+#: plugin.py:2612
+msgid "unknown"
+msgstr "neznámé"
+
+#: plugin.py:2617
+msgid "Server did not return a C-line or an OSCam block"
+msgstr "Server nevrátil C-linku ani blok OSCam"
+
+#: plugin.py:2621
+msgid ""
+"Failed to process line:\n"
+"%s"
+msgstr ""
+"Nepodařilo se zpracovat řádek:\n"
+"%s"
+
+#: plugin.py:2632
+msgid ""
+"Failed to write %s:\n"
+"%s"
+msgstr ""
+"Nepodařilo se zapsat %s:\n"
+"%s"
+
+#: plugin.py:2641
+msgid ""
+"Updated:  %s\n"
+msgstr ""
+"Aktualiz.: %s\n"
+
+#: plugin.py:2659
+msgid "No active TV channel detected."
+msgstr "Nebyl zjištěn žádný aktivní TV kanál."
+
+#: plugin.py:2670
+msgid ""
+"Current channel is not BISS encrypted.\n"
+"\n"
+"Channel: %s\n"
+"Detected CAIDs: %s\n"
+"(BISS requires CAID 2600)"
+msgstr ""
+"Aktuální kanál není šifrován v BISS.\n"
+"\n"
+"Kanál: %s\n"
+"Zjištěné CAID: %s\n"
+"(BISS vyžaduje CAID 2600)"
+
+#: plugin.py:2691
+msgid ""
+"Failed to save BISS key:\n"
+"%s"
+msgstr ""
+"Nepodařilo se uložit BISS klíč:\n"
+"%s"
+
+#: plugin.py:2703
+msgid ""
+"BISS key saved!\n"
+"\n"
+"Channel: %s (%s)\n"
+"Key:     %s\n"
+"Entry:   %s\n"
+"\n"
+"%s"
+msgstr ""
+"BISS klíč uložen!\n"
+"\n"
+"Kanál:   %s (%s)\n"
+"Klíč:    %s\n"
+"Záznam:  %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2741
+msgid "Applying BISS Key"
+msgstr "Použití BISS klíče"
+
+#: plugin.py:2742
+msgid "Saving BISS key to SoftCam.Key and restarting Emu..."
+msgstr "Ukládání BISS klíče do SoftCam.Key a restart Emu..."
+
+#: plugin.py:2789
+msgid "Install/Update emulator components + add readers"
+msgstr "Instalace/aktualizace emulátorů + přidání čteček"
+
+#: plugin.py:2800
+msgid "Add BISS Key (EmuInstaller)"
+msgstr "Přidat BISS klíč (EmuInstaller)"
+
+#: plugin.py:2801
+msgid "Add BISS key for current channel and restart Emu"
+msgstr "Přidat BISS klíč pro aktuální kanál a restartovat Emu"
+
+#: plugin.py:2811
+msgid "Start, stop, restart SoftCams (EmuInstaller)"
+msgstr "Spuštění, zastavení, restart SoftCams (EmuInstaller)"
+
+#: plugin.py:2820
+msgid "Restart softcam"
+msgstr "Restartovat softcam"
+
+#: plugin.py:2821
+msgid "Restart active softcam (EmuInstaller)"
+msgstr "Restartovat aktivní softcam (EmuInstaller)"

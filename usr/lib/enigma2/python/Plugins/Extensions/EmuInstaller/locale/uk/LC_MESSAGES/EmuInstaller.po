@@ -1,0 +1,1337 @@
+# Ukrainian translation for EmuInstaller
+msgid ""
+msgstr ""
+"Project-Id-Version: EmuInstaller 1.6\n"
+"POT-Creation-Date: 2026-12-14 18:35+0200\n"
+"PO-Revision-Date: 2026-12-14 18:35+0200\n"
+"Last-Translator: EmuInstaller Team\n"
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#: theme.py:24
+msgid "Cyber Cyan"
+msgstr "Кібер-блакитний"
+
+#: theme.py:25
+msgid "Royal Gold"
+msgstr "Королівське золото"
+
+#: theme.py:26
+msgid "Emerald Green"
+msgstr "Смарагдовий зелений"
+
+#: theme.py:27
+msgid "Neon Purple"
+msgstr "Неоновий фіолетовий"
+
+#: theme.py:28
+msgid "Crimson Red"
+msgstr "Багряно-червоний"
+
+#: updater.py:149
+msgid "Invalid update response from server."
+msgstr "Некоректна відповідь сервера оновлень."
+
+#: updater.py:171
+msgid "%s is up to date."
+msgstr "%s не потребує оновлення."
+
+#: updater.py:181
+msgid ""
+"New update available for %s!\n"
+"\n"
+"• Current Version: %s\n"
+"• Latest Version:  v%s\n"
+"\n"
+msgstr ""
+"Доступне нове оновлення для %s!\n"
+"\n"
+"• Поточна версія:  %s\n"
+"• Остання версія:  v%s\n"
+"\n"
+
+#: updater.py:187 updater.py:284
+msgid ""
+"What's New:\n"
+"%s\n"
+"\n"
+msgstr ""
+"Що нового:\n"
+"%s\n"
+"\n"
+
+#: updater.py:188 updater.py:285
+msgid "Do you want to install this update now?"
+msgstr "Встановити це оновлення зараз?"
+
+#: updater.py:200
+msgid ""
+"%s is up to date.\n"
+"\n"
+"Current Version: %s\n"
+"Latest Version:  %s"
+msgstr ""
+"%s актуальний.\n"
+"\n"
+"Поточна версія: %s\n"
+"Остання версія: %s"
+
+#: updater.py:215
+msgid ""
+"Update check failed:\n"
+"%s"
+msgstr ""
+"Помилка перевірки оновлень:\n"
+"%s"
+
+#: updater.py:236
+msgid "Updating %s"
+msgstr "Оновлення %s"
+
+#: updater.py:251
+msgid ""
+"%s updated successfully!\n"
+"Please restart Enigma2 (GUI)."
+msgstr ""
+"%s успішно оновлено!\n"
+"Перезапустіть Enigma2 (GUI)."
+
+#: updater.py:257
+msgid "Update installation failed. Please check your internet connection."
+msgstr "Помилка встановлення оновлення. Перевірте інтернет-з'єднання."
+
+#: updater.py:269
+msgid ""
+"%s update finished!\n"
+"Please restart Enigma2 (GUI) to apply changes."
+msgstr ""
+"Оновлення %s завершено!\n"
+"Перезапустіть Enigma2 (GUI) для застосування змін."
+
+#: updater.py:280
+msgid ""
+"Update Available: v%s (Current: %s)\n"
+"\n"
+msgstr ""
+"Доступне оновлення: v%s (Поточна: %s)\n"
+"\n"
+
+#: updater.py:294
+msgid ""
+"%s (v%s)\n"
+"\n"
+"Status: Up to date\n"
+"GitHub: %s"
+msgstr ""
+"%s (v%s)\n"
+"\n"
+"Статус: Актуальний\n"
+"GitHub: %s"
+
+#: emu_manager.py:399
+msgid "No SoftCam selected."
+msgstr "SoftCam не вибрано."
+
+#: emu_manager.py:403
+msgid ""
+"SoftCam binary not found:\n"
+"%s"
+msgstr ""
+"Бінарний файл SoftCam не знайдено:\n"
+"%s"
+
+#: emu_manager.py:848
+msgid ""
+"Emu Manager is currently disabled.\n"
+"Enable it in EmuInstaller -> OK -> Setup."
+msgstr ""
+"Менеджер Ему зараз вимкнено.\n"
+"Увімкніть у EmuInstaller -> OK -> Налашт."
+
+#: emu_manager.py:857
+msgid "No active SoftCam selected in Emu Manager."
+msgstr "У Менеджері Ему не вибрано активний SoftCam."
+
+#: emu_manager.py:867
+msgid "Restarted %s"
+msgstr "Перезапущено %s"
+
+#: emu_manager.py:874
+msgid ""
+"Failed to restart %s:\n"
+"%s"
+msgstr ""
+"Не вдалося перезапустити %s:\n"
+"%s"
+
+#: emu_manager.py:1011 plugin.py:2810
+msgid "Emu Manager"
+msgstr "Менеджер Ему"
+
+#: emu_manager.py:1019
+msgid "Stop"
+msgstr "Стоп"
+
+#: emu_manager.py:1020
+msgid "Start"
+msgstr "Старт"
+
+#: emu_manager.py:1021
+msgid "Restart"
+msgstr "Рестарт"
+
+#: emu_manager.py:1022
+msgid "Setup"
+msgstr "Налашт."
+
+#: emu_manager.py:1099
+msgid "Active (Running)"
+msgstr "Активний (Працює)"
+
+#: emu_manager.py:1101
+msgid "Selected (Stopped)"
+msgstr "Вибраний (Зупинено)"
+
+#: emu_manager.py:1103
+msgid "Inactive"
+msgstr "Неактивний"
+
+#: emu_manager.py:1106
+msgid "(No binaries in %s)"
+msgstr "(Немає файлів у %s)"
+
+#: emu_manager.py:1108
+msgid "Press GREEN in main menu to install"
+msgstr "Натисніть ЗЕЛЕНУ в головному меню для встановлення"
+
+#: emu_manager.py:1116
+msgid "Manager: ENABLED"
+msgstr "Менеджер: УВІМК."
+
+#: emu_manager.py:1120
+msgid "Manager: DISABLED"
+msgstr "Менеджер: ВИМК."
+
+#: emu_manager.py:1130
+msgid "Self-managed (All images)"
+msgstr "Власний режим (Усі іміжі)"
+
+#: emu_manager.py:1130
+msgid "Disabled (Image mode)"
+msgstr "Вимкнено (Режим іміжу)"
+
+#: emu_manager.py:1131 plugin.py:2667
+msgid "None"
+msgstr "Немає"
+
+#: emu_manager.py:1133
+msgid "Mode:     %s"
+msgstr "Режим:    %s"
+
+#: emu_manager.py:1134
+msgid "Bin Dir:  %s"
+msgstr "Тека Bin: %s"
+
+#: emu_manager.py:1135
+msgid "Cfg Dir:  %s"
+msgstr "Тека Cfg: %s"
+
+#: emu_manager.py:1136
+msgid "Selected: %s"
+msgstr "Вибрано:  %s"
+
+#: emu_manager.py:1137
+msgid "Running:  %s"
+msgstr "Працює:   %s"
+
+#: emu_manager.py:1139
+msgid "ECM Info:"
+msgstr "ECM Інфо:"
+
+#: emu_manager.py:1140
+msgid "(No active ECM info)"
+msgstr "(Немає активної ECM інформації)"
+
+#: emu_manager.py:1196
+msgid ""
+"Emu Manager error:\n"
+"%s"
+msgstr ""
+"Помилка Менеджера Ему:\n"
+"%s"
+
+#: emu_manager.py:1215
+msgid ""
+"Emu Manager is disabled.\n"
+"\n"
+"Enable self-managed Emu Manager and start %s?"
+msgstr ""
+"Менеджер Ему вимкнено.\n"
+"\n"
+"Увімкнути власний Менеджер Ему та запустити %s?"
+
+#: emu_manager.py:1232
+msgid "Restarting %s..."
+msgstr "Перезапуск %s..."
+
+#: emu_manager.py:1232
+msgid "Starting %s..."
+msgstr "Запуск %s..."
+
+#: emu_manager.py:1233
+msgid "Restarted %s successfully."
+msgstr "%s успішно перезапущено."
+
+#: emu_manager.py:1233
+msgid "Started %s successfully."
+msgstr "%s успішно запущено."
+
+#: emu_manager.py:1245
+msgid ""
+"No SoftCam binary available in %s.\n"
+"Install binaries first (GREEN in main menu)."
+msgstr ""
+"У %s немає бінарних файлів SoftCam.\n"
+"Спочатку встановіть їх (ЗЕЛЕНА в головному меню)."
+
+#: emu_manager.py:1263
+msgid "No SoftCam selected or running."
+msgstr "Немає вибраного чи запущеного SoftCam."
+
+#: emu_manager.py:1286
+msgid "No running SoftCam to stop."
+msgstr "Немає запущеного SoftCam для зупинки."
+
+#: emu_manager.py:1299
+msgid "Stopped %s."
+msgstr "Зупинено %s."
+
+#: emu_manager.py:1301
+msgid "Stopping %s..."
+msgstr "Зупинка %s..."
+
+#: emu_manager.py:1394
+msgid "Plugin Settings"
+msgstr "Налаштування плагіна"
+
+#: emu_manager.py:1399 biss_manager.py:1063 biss_manager.py:1071 plugin.py:1184 plugin.py:1480 plugin.py:1786
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: emu_manager.py:1400 plugin.py:1787
+msgid "Save"
+msgstr "Зберегти"
+
+#: emu_manager.py:1415
+msgid "Skin color style"
+msgstr "Кольоровий стиль оформлення"
+
+#: emu_manager.py:1416
+msgid "Auto restart Emu after update"
+msgstr "Авто-рестарт Ему після оновлення"
+
+#: emu_manager.py:1417
+msgid "Enable Emu Manager (self-managed)"
+msgstr "Увімкнути Менеджер Ему (власний)"
+
+#: emu_manager.py:1418
+msgid "SoftCam binaries directory"
+msgstr "Каталог бінарників SoftCam"
+
+#: emu_manager.py:1419
+msgid "SoftCam config directory"
+msgstr "Каталог конфігів SoftCam"
+
+#: emu_manager.py:1420
+msgid "Show 'Restart softcam' in extensions"
+msgstr "Показувати 'Рестарт softcam' у доповненнях"
+
+#: emu_manager.py:1462
+msgid ""
+"Failed to create directory:\n"
+"%s"
+msgstr ""
+"Не вдалося створити каталог:\n"
+"%s"
+
+#: biss_manager.py:148
+msgid "Invalid BISS key length (%d). Enter 16 hex digits (or 12 without checksums)."
+msgstr "Невірна довжина BISS ключа (%d). Введіть 16 hex символів (або 12 без контр. сум)."
+
+#: biss_manager.py:216 biss_manager.py:1011
+msgid "Unknown Channel"
+msgstr "Невідомий канал"
+
+#: biss_manager.py:504
+msgid "< Back"
+msgstr "< Назад"
+
+#: biss_manager.py:505
+msgid "CLR"
+msgstr "СКИД"
+
+#: biss_manager.py:506
+msgid "HIST"
+msgstr "ІСТ"
+
+#: biss_manager.py:507
+msgid "OK"
+msgstr "OK"
+
+#: biss_manager.py:918
+msgid "Add BISS Key"
+msgstr "Додати BISS ключ"
+
+#: biss_manager.py:1016
+msgid "Channel: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+msgstr "Канал: %s (%s)  |  SID: %04X  |  VPID: %04X  |  BISS ID: %s"
+
+#: biss_manager.py:1064
+msgid "Restore"
+msgstr "Відновити"
+
+#: biss_manager.py:1065
+msgid "Delete"
+msgstr "Видалити"
+
+#: biss_manager.py:1066
+msgid "Keys"
+msgstr "Клавіші"
+
+#: biss_manager.py:1067
+msgid "UP/DOWN: Select Key  |  OK/GREEN: Restore  |  YELLOW: Delete  |  LEFT: Keys"
+msgstr "ВГОРУ/ВНИЗ: Вибір | OK/ЗЕЛ: Віднов. | ЖОВТ: Видал. | ВЛІВО: Клавіші"
+
+#: biss_manager.py:1072
+msgid "OK / Save"
+msgstr "OK / Збер."
+
+#: biss_manager.py:1073
+msgid "Clear"
+msgstr "Очист."
+
+#: biss_manager.py:1074
+msgid "Saved Keys"
+msgstr "Збережені"
+
+#: biss_manager.py:1076
+msgid "Arrows: Navigate  |  RIGHT: Saved Keys  |  0-9: Digit  |  OK: Press Key"
+msgstr "Стрілки: Вибір | ВПРАВО: Збережені | 0-9: Цифра | OK: Ввід"
+
+#: biss_manager.py:1080
+msgid "Arrows: Navigate  |  0-9: Quick Digit  |  OK: Press Key  |  GREEN: Save"
+msgstr "Стрілки: Вибір | 0-9: Цифра | OK: Ввід | ЗЕЛ: Збер."
+
+#: biss_manager.py:1085
+msgid "%d / 16 hex"
+msgstr "%d / 16 hex"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (0/10)"
+msgstr "Збережені (0/10)"
+
+#: biss_manager.py:1144
+msgid "Saved Keys (%d/10)"
+msgstr "Збережені (%d/10)"
+
+#: biss_manager.py:1149
+msgid ""
+"No saved BISS keys yet.\n"
+"Save a key to store it here."
+msgstr ""
+"Немає збережених ключів BISS.\n"
+"Збережіть ключ для списку."
+
+#: biss_manager.py:1164
+msgid "OK: Restore  |  YELLOW: Delete"
+msgstr "OK: Віднов.  |  ЖОВТА: Видал."
+
+#: biss_manager.py:1326
+msgid "No saved BISS keys yet."
+msgstr "Збережених BISS ключів поки немає."
+
+#: plugin.py:138
+msgid ""
+"%s v%s\n"
+"Created by MNASR\n"
+"Supported images: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK button: Emu Manager (Start/Stop/Restart/Setup)\n"
+"Yellow button: Update binary / config / SoftCam.Key / CSS / plugin\n"
+"Blue button: Plugin Settings (Skin, Auto-restart, Emu Mgr)\n"
+"Menu button: Add reader (manual) or fetch free CCcam:\n"
+"  - CCCamIPTV.tv       (returns OSCam reader)\n"
+"  - cccam.net          (returns C-line, converted)\n"
+"  - cccampri.me        (returns C-line, converted)\n"
+"  - cccamsate.com      (returns C-line, converted)\n"
+"  - cccam-premium.pro  (returns C-line, converted)\n"
+"  - testcline.com      (captcha – manual entry)"
+msgstr ""
+"%s v%s\n"
+"Автор: MNASR\n"
+"Підтримувані іміжі: egami, atv, pli, opd, obh, spa, pure2, vix\n"
+"OK: Менеджер Ему (Старт/Стоп/Рестарт/Налашт.)\n"
+"Жовта: Оновити бінарник / конфіг / SoftCam.Key / CSS / плагін\n"
+"Синя: Налаштування плагіна (Стиль, Авто-рестарт, Менеджер Ему)\n"
+"Menu: Додати рідер (вручну) або отримати безкоштовний CCcam:\n"
+"  - CCCamIPTV.tv       (повертає рідер OSCam)\n"
+"  - cccam.net          (повертає C-лінію, конверт.)\n"
+"  - cccampri.me        (повертає C-лінію, конверт.)\n"
+"  - cccamsate.com      (повертає C-лінію, конверт.)\n"
+"  - cccam-premium.pro  (повертає C-лінію, конверт.)\n"
+"  - testcline.com      (капча – ручне введення)"
+
+#: plugin.py:381
+msgid "opkg not found. Cannot install from feed."
+msgstr "opkg не знайдено. Неможливо встановити з фіду."
+
+#: plugin.py:385
+msgid "Updating package list..."
+msgstr "Оновлення списку пакетів..."
+
+#: plugin.py:389
+msgid "opkg update failed. Continuing anyway..."
+msgstr "Збій opkg update. Продовжуємо попри це..."
+
+#: plugin.py:391
+msgid "Installing softcam-support and libdvbcsa..."
+msgstr "Встановлення softcam-support і libdvbcsa..."
+
+#: plugin.py:396
+msgid "softcam-support and libdvbcsa installed successfully."
+msgstr "softcam-support і libdvbcsa успішно встановлено."
+
+#: plugin.py:399
+msgid ""
+"softcam-support or libdvbcsa not found in feed.\n"
+"Continuing..."
+msgstr ""
+"softcam-support або libdvbcsa не знайдено на фіді.\n"
+"Продовжуємо..."
+
+#: plugin.py:402
+msgid "Error installing from feed: %s"
+msgstr "Помилка встановлення з фіду: %s"
+
+#: plugin.py:541
+msgid "No binary selected."
+msgstr "Бінарник не вибрано."
+
+#: plugin.py:554
+msgid "Downloaded %s is empty."
+msgstr "Завантажений файл %s порожній."
+
+#: plugin.py:558
+msgid "Downloaded %s is not a valid ELF binary."
+msgstr "Файл %s не є коректним ELF-бінарником."
+
+#: plugin.py:604
+msgid "Downloaded SoftCam.Key is empty."
+msgstr "Завантажений SoftCam.Key порожній."
+
+#: plugin.py:608
+msgid "Invalid SoftCam.Key response from server."
+msgstr "Некоректна відповідь SoftCam.Key із сервера."
+
+#: plugin.py:761
+msgid "Downloaded CSS file is empty."
+msgstr "Завантажений CSS файл порожній."
+
+#: plugin.py:765
+msgid "Invalid CSS response from server."
+msgstr "Некоректна CSS відповідь із сервера."
+
+#: plugin.py:1181
+msgid "Select Option"
+msgstr "Оберіть варіант"
+
+#: plugin.py:1185
+msgid "Select"
+msgstr "Вибрати"
+
+#: plugin.py:1275
+msgid "Free CCcam — %s"
+msgstr "Безкоштовний CCcam — %s"
+
+#: plugin.py:1276
+msgid "Fetching free CCcam line…"
+msgstr "Отримання безкоштовної лінії CCcam…"
+
+#: plugin.py:1277
+msgid "Provider: %s"
+msgstr "Провайдер: %s"
+
+#: plugin.py:1468
+msgid "Free CCcam (TestCline)"
+msgstr "Безкоштовний CCcam (TestCline)"
+
+#: plugin.py:1477
+msgid "Loading captcha, please wait..."
+msgstr "Завантаження капчі, зачекайте..."
+
+#: plugin.py:1481
+msgid "Submit"
+msgstr "Надісл."
+
+#: plugin.py:1484
+msgid "Captcha Answer"
+msgstr "Код капчі"
+
+#: plugin.py:1534
+msgid "Captcha loaded (image preview unavailable)"
+msgstr "Капчу завантажено (попередній перегляд недоступний)"
+
+#: plugin.py:1535 plugin.py:1539
+msgid "Open %s on a PC to see the image"
+msgstr "Відкрийте %s на ПК, щоб побачити зображення"
+
+#: plugin.py:1538
+msgid "Captcha loaded (preview error: %s)"
+msgstr "Капчу завантажено (помилка показу: %s)"
+
+#: plugin.py:1542
+msgid "Captcha loaded – enter the number"
+msgstr "Капчу завантажено – введіть число"
+
+#: plugin.py:1543
+msgid "Enter the number you see in the image above"
+msgstr "Введіть число, яке бачите на зображенні вище"
+
+#: plugin.py:1546
+msgid "Failed to load captcha"
+msgstr "Не вдалося завантажити капчу"
+
+#: plugin.py:1550
+msgid ""
+"Failed to load captcha:\n"
+"%s"
+msgstr ""
+"Помилка завантаження капчі:\n"
+"%s"
+
+#: plugin.py:1561
+msgid "Captcha is still loading – please wait."
+msgstr "Капча ще завантажується – зачекайте."
+
+#: plugin.py:1569
+msgid "Please enter the captcha answer."
+msgstr "Будь ласка, введіть відповідь капчі."
+
+#: plugin.py:1574
+msgid "Submitting captcha, please wait..."
+msgstr "Надсилання капчі, зачекайте..."
+
+#: plugin.py:1629 plugin.py:2637
+msgid ""
+"Free CCcam added!\n"
+"\n"
+msgstr ""
+"Безкоштовний CCcam додано!\n"
+"\n"
+
+#: plugin.py:1630 plugin.py:2638
+msgid ""
+"Provider: %s\n"
+msgstr ""
+"Провайдер: %s\n"
+
+#: plugin.py:1631 plugin.py:2639
+msgid ""
+"File:     %s\n"
+msgstr ""
+"Файл:      %s\n"
+
+#: plugin.py:1632 plugin.py:2640
+msgid ""
+"Label:    %s\n"
+msgstr ""
+"Мітка:     %s\n"
+
+#: plugin.py:1633 plugin.py:2643
+msgid ""
+"\n"
+"C-Line:\n"
+"%s\n"
+msgstr ""
+"\n"
+"C-лінія:\n"
+"%s\n"
+
+#: plugin.py:1634 plugin.py:2644
+msgid ""
+"\n"
+"Restart oscam/ncam to apply."
+msgstr ""
+"\n"
+"Перезапустіть oscam/ncam для застосування."
+
+#: plugin.py:1652
+msgid ""
+"Failed to write reader:\n"
+"%s"
+msgstr ""
+"Помилка запису рідера:\n"
+"%s"
+
+#: plugin.py:1661
+msgid "(no hints)"
+msgstr "(немає підказок)"
+
+#: plugin.py:1666
+msgid ""
+"Failed to get C-line.\n"
+"\n"
+"Hints: %s\n"
+"\n"
+"Possible reasons:\n"
+"- Wrong captcha answer\n"
+"- Already got a line in last 24h\n"
+"- Captcha expired\n"
+"\n"
+"Try again later or use another provider."
+msgstr ""
+"Не вдалося отримати C-лінію.\n"
+"\n"
+"Підказки: %s\n"
+"\n"
+"Можливі причини:\n"
+"- Неправильний код капчі\n"
+"- Лінію вже отримано за останні 24г\n"
+"- Термін капчі минув\n"
+"\n"
+"Спробуйте пізніше або виберіть інший сервіс."
+
+#: plugin.py:1682
+msgid ""
+"Submit failed:\n"
+"%s"
+msgstr ""
+"Помилка надсилання:\n"
+"%s"
+
+#: plugin.py:1760
+msgid "Add Reader (%s)"
+msgstr "Додати рідер (%s)"
+
+#: plugin.py:1778
+msgid "Label"
+msgstr "Мітка"
+
+#: plugin.py:1779
+msgid "Host"
+msgstr "Хост"
+
+#: plugin.py:1780
+msgid "Port"
+msgstr "Порт"
+
+#: plugin.py:1781
+msgid "Username"
+msgstr "Логін"
+
+#: plugin.py:1782
+msgid "Password"
+msgstr "Пароль"
+
+#: plugin.py:1805
+msgid "All fields are required!"
+msgstr "Усі поля обов'язкові!"
+
+#: plugin.py:1816
+msgid "Reader added successfully!"
+msgstr "Рідер успішно додано!"
+
+#: plugin.py:1820
+msgid ""
+"Failed to write file:\n"
+"%s"
+msgstr ""
+"Помилка запису файлу:\n"
+"%s"
+
+#: plugin.py:1985 plugin.py:2023
+msgid "Checking..."
+msgstr "Перевірка..."
+
+#: plugin.py:1989
+msgid "Exit"
+msgstr "Вихід"
+
+#: plugin.py:1990
+msgid "INSTALL EMU"
+msgstr "ВСТ. ЕМУ"
+
+#: plugin.py:1991
+msgid "UPDATE"
+msgstr "ОНОВИТИ"
+
+#: plugin.py:1992
+msgid "SETTINGS"
+msgstr "НАЛАШТ."
+
+#: plugin.py:1993
+msgid "READERS"
+msgstr "РИДЕРИ"
+
+#: plugin.py:1994
+msgid "INFO"
+msgstr "ІНФО"
+
+#: plugin.py:2053
+msgid "Connected"
+msgstr "Підкл."
+
+#: plugin.py:2055
+msgid "Disconnected"
+msgstr "Немає з'єдн."
+
+#: plugin.py:2103
+msgid "Unknown"
+msgstr "Невідомо"
+
+#: plugin.py:2105
+msgid "ON (%s)"
+msgstr "УВІМК (%s)"
+
+#: plugin.py:2107
+msgid "OFF (Image mode)"
+msgstr "ВИМК (Режим іміжу)"
+
+#: plugin.py:2110
+msgid ""
+"Image: %s | Skin: %s\n"
+"Emu Mgr: %s\n"
+"\n"
+"OK     - Emu Manager (Start/Stop/Setup)\n"
+"\n"
+"GREEN  - Install emulator components\n"
+"\n"
+"YELLOW - Update binary, config, key,\n"
+"         CSS, or plugin\n"
+"\n"
+"BLUE   - Plugin Settings (Skin,\n"
+"         Auto-restart, Emu Manager)\n"
+"\n"
+"MENU   - Add reader (manual) or\n"
+"         fetch a free CCcam line"
+msgstr ""
+"Іміж: %s | Стиль: %s\n"
+"Менеджер Ему: %s\n"
+"\n"
+"OK     - Менеджер Ему (Старт/Стоп/Налашт.)\n"
+"\n"
+"ЗЕЛЕНА - Встановити компоненти емулятора\n"
+"\n"
+"ЖОВТА  - Оновити бінарник, конфіг, ключ,\n"
+"         CSS або плагін\n"
+"\n"
+"СИНЯ   - Налаштування плагіна (Стиль,\n"
+"         Авто-рестарт, Менеджер Ему)\n"
+"\n"
+"MENU   - Додати рідер (вручну) або\n"
+"         отримати безкоштовний CCcam"
+
+#: plugin.py:2123
+msgid "0      - Add BISS Key (%s)"
+msgstr "0      - Додати BISS (%s)"
+
+#: plugin.py:2125
+msgid "0      - Add BISS Key (BISS channel)"
+msgstr "0      - Додати BISS (канал BISS)"
+
+#: plugin.py:2128
+msgid ""
+"Free CCcam providers:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    returns OSCam reader\n"
+"\n"
+"• cccam.net\n"
+"    returns C-line\n"
+"\n"
+"• cccampri.me\n"
+"    returns C-line\n"
+"\n"
+"• cccamsate.com\n"
+"    returns C-line\n"
+"\n"
+"• cccam-premium.pro\n"
+"    returns C-line\n"
+"\n"
+"• testcline.com\n"
+"    captcha (manual entry)"
+msgstr ""
+"Безкоштовні CCcam сервіси:\n"
+"\n"
+"• CCCamIPTV.tv\n"
+"    повертає рідер OSCam\n"
+"\n"
+"• cccam.net\n"
+"    повертає C-лінію\n"
+"\n"
+"• cccampri.me\n"
+"    повертає C-лінію\n"
+"\n"
+"• cccamsate.com\n"
+"    повертає C-лінію\n"
+"\n"
+"• cccam-premium.pro\n"
+"    повертає C-лінію\n"
+"\n"
+"• testcline.com\n"
+"    капча (ручне введення)"
+
+#: plugin.py:2152
+msgid "Installing Emulators (Emu Manager)"
+msgstr "Встановлення емуляторів (Менеджер Ему)"
+
+#: plugin.py:2153
+msgid ""
+"Downloading emubin.tar.gz -> %s\n"
+"Downloading emuconfig.tar.gz -> %s..."
+msgstr ""
+"Завантаження emubin.tar.gz -> %s\n"
+"Завантаження emuconfig.tar.gz -> %s..."
+
+#: plugin.py:2160 plugin.py:2240
+msgid "Image not recognized. Cannot proceed."
+msgstr "Іміж не розпізнано. Продовження неможливе."
+
+#: plugin.py:2172
+msgid "Downloading script package..."
+msgstr "Завантаження пакета скриптів..."
+
+#: plugin.py:2175
+msgid "Downloading binary package..."
+msgstr "Завантаження пакета бінарників..."
+
+#: plugin.py:2178
+msgid "Downloading config package..."
+msgstr "Завантаження пакета конфігів..."
+
+#: plugin.py:2182
+msgid ""
+"Download failed:\n"
+"%s"
+msgstr ""
+"Помилка завантаження:\n"
+"%s"
+
+#: plugin.py:2191
+msgid ""
+"Extraction failed:\n"
+"%s"
+msgstr ""
+"Помилка розпакування:\n"
+"%s"
+
+#: plugin.py:2201
+msgid "Installation completed successfully!"
+msgstr "Встановлення успішно завершено!"
+
+#: plugin.py:2207
+msgid "Update Binary Files (oscam/ncam)"
+msgstr "Оновити бінарні файли (oscam/ncam)"
+
+#: plugin.py:2208
+msgid "Update Config Files"
+msgstr "Оновити файли конфігурації"
+
+#: plugin.py:2209
+msgid "Update SoftCam.Key"
+msgstr "Оновити SoftCam.Key"
+
+#: plugin.py:2210
+msgid "Download OSCam WebIF CSS Style"
+msgstr "Завантажити CSS стиль OSCam WebIF"
+
+#: plugin.py:2211
+msgid "Update Plugin (online)"
+msgstr "Оновити плагін (онлайн)"
+
+#: plugin.py:2215
+msgid "Select what to update"
+msgstr "Виберіть, що оновити"
+
+#: plugin.py:2249
+msgid "Both (oscam-icam & ncam-icam)"
+msgstr "Обидва (oscam-icam і ncam-icam)"
+
+#: plugin.py:2253
+msgid "Select binary to update (%s)"
+msgstr "Виберіть бінарник для оновлення (%s)"
+
+#: plugin.py:2269
+msgid "Updating Config Files"
+msgstr "Оновлення файлів конфігурації"
+
+#: plugin.py:2270
+msgid "Downloading emuconfig.tar.gz to %s..."
+msgstr "Завантаження emuconfig.tar.gz до %s..."
+
+#: plugin.py:2282
+msgid "Updating SoftCam.Key"
+msgstr "Оновлення SoftCam.Key"
+
+#: plugin.py:2283
+msgid "Downloading SoftCam.Key..."
+msgstr "Завантаження SoftCam.Key..."
+
+#: plugin.py:2290
+msgid "OSCam WebIF CSS Styles"
+msgstr "Стилі CSS OSCam WebIF"
+
+#: plugin.py:2291
+msgid "Fetching available OSCam WebIF CSS styles..."
+msgstr "Отримання доступних стилів CSS OSCam WebIF..."
+
+#: plugin.py:2311
+msgid "Updating Binary Files"
+msgstr "Оновлення бінарних файлів"
+
+#: plugin.py:2312
+msgid "Downloading %s to %s..."
+msgstr "Завантаження %s до %s..."
+
+#: plugin.py:2323
+msgid ""
+"Failed to load CSS styles:\n"
+"%s"
+msgstr ""
+"Помилка завантаження стилів CSS:\n"
+"%s"
+
+#: plugin.py:2331
+msgid "No CSS styles found."
+msgstr "Стилів CSS не знайдено."
+
+#: plugin.py:2338
+msgid "Select OSCam WebIF CSS Style"
+msgstr "Виберіть CSS стиль OSCam WebIF"
+
+#: plugin.py:2348
+msgid "All OSCam config folders (%d)"
+msgstr "Усі теки конфігу OSCam (%d)"
+
+#: plugin.py:2353
+msgid "Download CSS to which OSCam folder?"
+msgstr "У яку теку OSCam завантажити CSS?"
+
+#: plugin.py:2369
+msgid "Downloading OSCam WebIF CSS"
+msgstr "Завантаження CSS OSCam WebIF"
+
+#: plugin.py:2370
+msgid "Downloading %s..."
+msgstr "Завантаження %s..."
+
+#: plugin.py:2381
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr ""
+"Помилка оновлення:\n"
+"%s"
+
+#: plugin.py:2390 plugin.py:2700
+msgid "Auto-restarted: %s"
+msgstr "Авто-рестарт: %s"
+
+#: plugin.py:2393
+msgid "Restart OSCam to apply."
+msgstr "Перезапустіть OSCam для застосування."
+
+#: plugin.py:2394 plugin.py:2702
+msgid "Restart your softcam to apply."
+msgstr "Перезапустіть ваш softcam для застосування."
+
+#: plugin.py:2403
+msgid "%s (%d bytes)"
+msgstr "%s (%d байт)"
+
+#: plugin.py:2407 plugin.py:2457
+msgid "(none)"
+msgstr "(немає)"
+
+#: plugin.py:2408
+msgid ""
+"Binary files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files:  %s\n"
+"\n"
+"%s"
+msgstr ""
+"Бінарні файли успішно оновлено!\n"
+"\n"
+"Мета:  %s\n"
+"Файли: %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2417
+msgid ""
+"Config files updated successfully!\n"
+"\n"
+"Target: %s\n"
+"Files updated: %d\n"
+"\n"
+"%s"
+msgstr ""
+"Файли конфігурації успішно оновлено!\n"
+"\n"
+"Мета:              %s\n"
+"Оновлено файлів:   %d\n"
+"\n"
+"%s"
+
+#: plugin.py:2427
+msgid ""
+"SoftCam.Key updated successfully! (%d bytes)\n"
+"\n"
+"Updated paths:\n"
+"%s\n"
+"\n"
+"%s"
+msgstr ""
+"SoftCam.Key успішно оновлено! (%d байт)\n"
+"\n"
+"Оновлені шляхи:\n"
+"%s\n"
+"\n"
+"%s"
+
+#: plugin.py:2438
+msgid ""
+"OSCam WebIF CSS downloaded successfully!\n"
+"\n"
+"Style: %s (%d bytes)\n"
+"Saved to:\n"
+"%s"
+msgstr ""
+"CSS для OSCam WebIF завантажено!\n"
+"\n"
+"Стиль: %s (%d байт)\n"
+"Збережено до:\n"
+"%s"
+
+#: plugin.py:2445
+msgid ""
+"\n"
+"\n"
+"Updated httpcss in:\n"
+"%s"
+msgstr ""
+"\n"
+"\n"
+"Оновлено httpcss у:\n"
+"%s"
+
+#: plugin.py:2452
+msgid ""
+"Emulator components installed (Emu Manager mode)!\n"
+"\n"
+"Binaries (%s):\n"
+"  %s\n"
+"\n"
+"Config (%s):\n"
+"  %d files\n"
+"\n"
+"Press OK in EmuInstaller to start your SoftCam."
+msgstr ""
+"Компоненти емулятора встановлено (режим Менеджера Ему)!\n"
+"\n"
+"Бінарники (%s):\n"
+"  %s\n"
+"\n"
+"Конфіги (%s):\n"
+"  %d файлів\n"
+"\n"
+"Натисніть OK в EmuInstaller, щоб запустити SoftCam."
+
+#: plugin.py:2459
+msgid "Update completed successfully!"
+msgstr "Оновлення успішно завершено!"
+
+#: plugin.py:2468
+msgid "Select softcam"
+msgstr "Виберіть softcam"
+
+#: plugin.py:2474
+msgid "NewCamd (mgcamd)"
+msgstr "NewCamd (mgcamd)"
+
+#: plugin.py:2477
+msgid "Select reader type"
+msgstr "Виберіть тип рідера"
+
+#: plugin.py:2492
+msgid "Add BISS Key        (current BISS channel)"
+msgstr "Додати BISS ключ    (поточний канал BISS)"
+
+#: plugin.py:2494
+msgid "Add Reader          (manual CCcam / NewCamd)"
+msgstr "Додати рідер        (ручний CCcam / NewCamd)"
+
+#: plugin.py:2495
+msgid "CCCamIPTV.tv        (returns OSCam reader)"
+msgstr "CCCamIPTV.tv        (повертає рідер OSCam)"
+
+#: plugin.py:2496
+msgid "cccam.net           (returns C-line, converted)"
+msgstr "cccam.net           (повертає C-лінію, конверт.)"
+
+#: plugin.py:2497
+msgid "cccampri.me         (returns C-line, converted)"
+msgstr "cccampri.me         (повертає C-лінію, конверт.)"
+
+#: plugin.py:2498
+msgid "cccamsate.com       (returns C-line, converted)"
+msgstr "cccamsate.com       (повертає C-лінію, конверт.)"
+
+#: plugin.py:2499
+msgid "cccam-premium.pro   (returns C-line, converted)"
+msgstr "cccam-premium.pro   (повертає C-лінію, конверт.)"
+
+#: plugin.py:2500
+msgid "testcline.com       (captcha – manual entry)"
+msgstr "testcline.com       (капча – ручне введення)"
+
+#: plugin.py:2508
+msgid "Readers & Free CCcam"
+msgstr "Рідери та Безкоштовний CCcam"
+
+#: plugin.py:2533
+msgid ""
+"Could not detect oscam or ncam config directory.\n"
+"\n"
+"Make sure oscam/ncam is running (version file in /var/volatile/tmp/.oscam/ or .ncam/)."
+msgstr ""
+"Не вдалося виявити теку конфігурації oscam або ncam.\n"
+"\n"
+"Переконайтеся, що oscam/ncam працює (файл версії у /var/volatile/tmp/.oscam/ або .ncam/)."
+
+#: plugin.py:2546
+msgid "Add free CCcam to which softcam?"
+msgstr "До якого softcam додати безкоштовний CCcam?"
+
+#: plugin.py:2601
+msgid ""
+"Failed to fetch free CCcam:\n"
+"%s"
+msgstr ""
+"Не вдалося отримати безкоштовний CCcam:\n"
+"%s"
+
+#: plugin.py:2606
+msgid "No data returned from provider."
+msgstr "Провайдер не повернув даних."
+
+#: plugin.py:2612
+msgid "unknown"
+msgstr "невідомо"
+
+#: plugin.py:2617
+msgid "Server did not return a C-line or an OSCam block"
+msgstr "Сервер не повернув C-лінію або блок OSCam"
+
+#: plugin.py:2621
+msgid ""
+"Failed to process line:\n"
+"%s"
+msgstr ""
+"Помилка обробки рядка:\n"
+"%s"
+
+#: plugin.py:2632
+msgid ""
+"Failed to write %s:\n"
+"%s"
+msgstr ""
+"Помилка запису %s:\n"
+"%s"
+
+#: plugin.py:2641
+msgid ""
+"Updated:  %s\n"
+msgstr ""
+"Оновл.:    %s\n"
+
+#: plugin.py:2659
+msgid "No active TV channel detected."
+msgstr "Активний ТВ канал не виявлено."
+
+#: plugin.py:2670
+msgid ""
+"Current channel is not BISS encrypted.\n"
+"\n"
+"Channel: %s\n"
+"Detected CAIDs: %s\n"
+"(BISS requires CAID 2600)"
+msgstr ""
+"Поточний канал не зашифрований у BISS.\n"
+"\n"
+"Канал: %s\n"
+"Виявлені CAID: %s\n"
+"(Для BISS потрібен CAID 2600)"
+
+#: plugin.py:2691
+msgid ""
+"Failed to save BISS key:\n"
+"%s"
+msgstr ""
+"Помилка збереження BISS ключа:\n"
+"%s"
+
+#: plugin.py:2703
+msgid ""
+"BISS key saved!\n"
+"\n"
+"Channel: %s (%s)\n"
+"Key:     %s\n"
+"Entry:   %s\n"
+"\n"
+"%s"
+msgstr ""
+"BISS ключ збережено!\n"
+"\n"
+"Канал: %s (%s)\n"
+"Ключ:  %s\n"
+"Запис: %s\n"
+"\n"
+"%s"
+
+#: plugin.py:2741
+msgid "Applying BISS Key"
+msgstr "Застосування BISS ключа"
+
+#: plugin.py:2742
+msgid "Saving BISS key to SoftCam.Key and restarting Emu..."
+msgstr "Збереження BISS ключа в SoftCam.Key та перезапуск Ему..."
+
+#: plugin.py:2789
+msgid "Install/Update emulator components + add readers"
+msgstr "Встановлення/оновлення емуляторів + додавання рідерів"
+
+#: plugin.py:2800
+msgid "Add BISS Key (EmuInstaller)"
+msgstr "Додати BISS ключ (EmuInstaller)"
+
+#: plugin.py:2801
+msgid "Add BISS key for current channel and restart Emu"
+msgstr "Додати BISS ключ для поточного каналу та перезапустити Emu"
+
+#: plugin.py:2811
+msgid "Start, stop, restart SoftCams (EmuInstaller)"
+msgstr "Запуск, зупинка, перезапуск SoftCams (EmuInstaller)"
+
+#: plugin.py:2820
+msgid "Restart softcam"
+msgstr "Рестарт softcam"
+
+#: plugin.py:2821
+msgid "Restart active softcam (EmuInstaller)"
+msgstr "Перезапустити активний softcam (EmuInstaller)"

@@ -1,5 +1,7 @@
 {
-    "version": "2.0.0",
-    "changelog": "- Universal Pure-Python package (all architectures, Python 3)\n- Built-in self-managed Emu Manager & auto Emu restart after updates\n- BISS Key Adder with 3D Lite Hex Keyboard, 10-key history & Hotkey support\n- 5 colored skin themes, OSCam WebIF CSS styles & 14 languages",
-    "script_url": "https://raw.githubusercontent.com/popking159/EmuInstaller/main/myinstaller.sh"
+    "version": "2.1.0",
+    "changelog": "- Bumped version to 2.1.0\n- Python 3.15 support (validated across Python 3.12 - 3.15; replaced deprecated datetime.utcnow & updated tarfile extraction)\n- Removed legacy .ipk files from the repository (installer now fetches exclusively from GitHub Releases)\n- Automated GitHub Actions CI/CD workflow & GitHub Releases with SHA-256 checksums\n- Universal pure-Python package (Architecture: all)\n- Built-in self-managed Emu Manager & auto Emu restart after updates\n- BISS Key Adder with Aglare-style 3D Lite Hex Keyboard, 10-key history & Hotkey support\n- 5 colored skin themes, OSCam WebIF CSS styles & 14 languages",
+    "script_url": "https://raw.githubusercontent.com/popking159/EmuInstaller/main/myinstaller.sh",
+    "release_url": "https://github.com/popking159/EmuInstaller/releases/latest",
+    "download_url": "https://github.com/popking159/EmuInstaller/releases/latest/download/enigma2-plugin-extensions-emuinstaller_all.ipk"
 }
